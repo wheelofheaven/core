@@ -11,21 +11,12 @@ and the software that publishes them.
 
 ## Purpose
 
-Wheel of Heaven reads ancient creation traditions through a declared Raëlian
-interpretive lens and tests that reading against primary texts, scholarship,
-scientific and historical context, comparative traditions, and criticism.
-This repository makes that work inspectable without pretending that the
-project's adopted framework is the same thing as external validation.
+Wheel of Heaven independently investigates the hypothesis that life on Earth was engineered by a human-like parent civilization, that religions and mythology preserve traces of its interventions, and that it still evaluates humanity for a possible scientific and technological inheritance.
+The programme also examines humanity's possible future in abundance, AI, robotics, life engineering and space exploration.
+Each part requires its own evidence.
 
-The core is authoritative for:
-
-- framework definitions and their dependencies;
-- precisely stated claims and their current research status;
-- distinctions among source reports, observations, models, hypotheses,
-  interpretations, and normative proposals;
-- evidence maps, source notes, limitations, challenges, and revision triggers;
-- research questions and methods;
-- conceptual versions, RFCs, and durable decisions.
+The [independent-inquiry charter](docs/foundations/independent-inquiry.md) defines the project's purpose and source independence.
+The core makes claims, evidence, alternatives, dependencies and revision history inspectable so others can reproduce, challenge and extend the work.
 
 ## Repository boundaries
 
@@ -46,15 +37,15 @@ status while pointing back to those IDs.
 
 ## Declared stance
 
-Wheel of Heaven is not neutral about its interpretive starting point. The
-Raëlian source material is its foundational canon. That project commitment is
-recorded explicitly and is kept separate from empirical support, scholarly
-acceptance, and document maturity.
+The founder, Zara Zinsfuss, is a Raëlian and regards the evidence as persuasive.
+Raëlism is a major source and, in his assessment, the most prominent exponent of the hypothesis.
+His conviction is disclosed; it does not determine the investigation's conclusions.
 
-An internally adopted premise may remain externally contested, empirically
-unverified, or unsupported. Conversely, an empirical observation does not
-become part of the framework merely because it is well established. The core
-records both axes.
+The framework, methods and data must remain usable if a source or Raëlism itself proves unreliable.
+Individual claims must be revised when their support fails.
+The dictated Messages remain a defined source corpus, not a final authority on historical or physical reality.
+[ADR 0021](decisions/0021-independent-inquiry.md) records this clarification.
+Project adoption, source reports and empirical support remain separate.
 
 ## Repository map
 
@@ -76,16 +67,11 @@ records both axes.
 
 ## Current status
 
-This is a version `0.1.0` foundation and pilot. The repository establishes the
-governance and claim model, and records three representative framework claims:
-
-1. the Elohim-civilization hypothesis;
-2. the proposed identity of the Anunnaki and the Elohim;
-3. the precessional world-age chronology.
-
-All three records are drafts. They document existing Wheel of Heaven
-positions; they do not newly validate those positions. Their evidence maps are
-`scoped` and `contested`, not systematic reviews.
+The catalog contains 80 accepted project records.
+Acceptance describes repository use, not external verification.
+The central Elohim-civilization hypothesis remains `scoped` and `contested`.
+The 2026-12-05 stance correction changes its dependency model, not its evidence status.
+Existing cycles and decisions retain their historical versions.
 
 ## Validation
 

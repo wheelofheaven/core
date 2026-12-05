@@ -1,8 +1,8 @@
 ---
 title: Elohim-civilization hypothesis
 status: accepted
-version: 0.2.2
-last_reviewed: 2026-11-22
+version: 1.0.0
+last_reviewed: 2026-12-05
 claim_id: woh-claim-0001
 ---
 
@@ -20,7 +20,7 @@ the reader-facing label `framework`.
 
 ## Claim decomposition
 
-The proposition depends on several claims that must not be silently merged:
+The current argument combines several layers that must not be silently merged:
 
 1. **Source report:** *The Book Which Tells the Truth* presents its speakers as
    people like terrestrial humans who live on another planet.
@@ -28,19 +28,18 @@ The proposition depends on several claims that must not be silently merged:
    reports the artificial creation of terrestrial life.
 3. **Interpretation:** Wheel identifies those reported beings with the referent
    behind selected biblical uses of `Elohim`.
-4. **Hypothesis:** the source report and interpretive identification describe
-   historical and biological reality rather than revelation, fiction,
-   allegory, error, or another explanatory category.
+4. **Hypothesis:** the civilization and life-engineering activity are
+   historical and biological realities. Establishing that a text reports
+   them does not establish that they occurred.
 
-Parts 1–2 — the report layer — are now recorded separately as
-[`woh-claim-0070`, the canonical contact report](canonical-contact-report.md),
-on which this claim depends. The partial split was adopted by
-[RFC 0006](../../rfcs/0006-split-canonical-contact-report.md) and
-[ADR 0007](../../decisions/0007-split-canonical-contact-report.md); this
-record retains the interpretive identification (3) and the hypothesis (4) as
-one bundle. The full four-way decomposition is deferred until a review of
-the identification or design-of-life subclaims actually advances toward
-`reviewed`.
+Parts 1–2 are recorded separately as
+[`woh-claim-0070`, the canonical contact report](canonical-contact-report.md).
+The report remains the documented provenance and a current source for the hypothesis.
+It is no longer a mandatory dependency: [ADR 0021](../../decisions/0021-independent-inquiry.md)
+amends the dependency introduced by [ADR 0007](../../decisions/0007-split-canonical-contact-report.md).
+The hypothesis can be formulated and investigated if that report is unreliable.
+This change supplies no independent evidence and does not imply that the existing case survives unchanged.
+The exact proposition and the bundled identification remain unchanged; a future decomposition must preserve their distinct evidential burdens.
 
 ## Current project role
 
@@ -54,7 +53,7 @@ archaeology, biology, astronomy, or religious studies.
 
 ### Canonical source report
 
-The report layer this hypothesis stands on is carried by
+The Raëlian account that motivated this hypothesis is recorded by
 [`woh-claim-0070`](canonical-contact-report.md):
 
 - `TBWTT-1:53`, reporting that the speakers are people like humans and live on
@@ -81,6 +80,14 @@ typed claim. In particular:
   specific ancient account;
 - repetition of the central proposition by later authors is not independent
   confirmation when their work depends on earlier alternative-history sources.
+
+## Source independence
+
+The working hypothesis is open to investigation independently of accepting Raëlism.
+Its currently recorded off-world and life-design basis is nevertheless strongly dependent on Raëlian testimony.
+Removing a mandatory source-report edge from the model does not transform that testimony into independent evidence.
+The evidence map must identify what survives a source-withholding exercise and where support is absent.
+This record does not encompass the whole programme's questions about continuing presence, evaluation or future inheritance; those require separate claims.
 
 ## Alternatives and challenges
 
@@ -137,7 +144,7 @@ Those require separate claims or are outside the research core.
 
 Revise or split this specification when:
 
-- the canonical contact report record (`woh-claim-0070`) materially changes;
+- source criticism changes the support supplied by the contact report; reassess that support without treating the report as a necessary premise;
 - the `Elohim` identification changes independently of the civilization claim;
 - a reproducible review materially changes the state of relevant historical,
   philological, biological, or source-critical evidence;

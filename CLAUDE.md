@@ -14,9 +14,10 @@ history.
    elaborate adjacent theory.
 3. Keep claim kind, framework relation, evidence status, lifecycle, and public
    label separate. Never infer one automatically from another.
-4. Represent the Raëlian canon as Wheel of Heaven's declared interpretive
-   centre. Do not misrepresent that stance as empirical validation or academic
-   consensus.
+4. Follow the independent-inquiry charter in `docs/foundations/independent-inquiry.md`.
+   Investigate the parent-civilization hypothesis independently. Raëlism is a
+   major source and the founder's conviction, not the authority deciding results.
+   Keep source provenance, personal conviction and evidential support separate.
 5. Distinguish what a source reports from what Wheel of Heaven infers. Use
    stable source IDs and locators. Never invent citations, identifiers,
    quotations, translations, results, or consensus.
@@ -37,7 +38,7 @@ history.
 Do not independently:
 
 - promote a draft claim, framework specification, RFC, or decision;
-- change the foundational-canon stance;
+- change the independent-inquiry stance or the defined textual boundaries of the Messages;
 - add a new foundational claim or identify two historical figures, traditions,
   or beings as the same referent;
 - invent a chronology, causal mechanism, translation, etymology, source
@@ -55,8 +56,10 @@ but must not fill unknowns with authoritative-looking content.
 New research starts from an expectation, not from a thesis. Follow
 [`docs/methodology/research-programme.md`](docs/methodology/research-programme.md):
 
-- Take the kernel (`python3 scripts/research/programme.py kernel`) as given
-  for derivation. Do not argue for or against it inside a cycle.
+- Use the kernel (`python3 scripts/research/programme.py kernel`) conditionally
+  for derivation. Foundational claims remain open to adverse evidence and review.
+- Record what support survives when Raëlian reports are withheld, and what
+  loses support. Do not count textual agreement as independent corroboration.
 - Register expectations in `model/expectations/` and commit them before any
   target is inspected. Do not edit a registered record's statement, question,
   criteria, rivals or novelty afterwards; withdraw it and keep it.

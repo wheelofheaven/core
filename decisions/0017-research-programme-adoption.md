@@ -12,6 +12,8 @@ related_rfcs:
 
 # ADR 0017: Adopt the research programme of registered expectations (RFC 0009)
 
+> Current amendment: [ADR 0021](0021-independent-inquiry.md) changes the project-wide stance, the 0001-to-0070 dependency and the interpretation of conditional kernel derivation as specified there. The historical decision below is preserved.
+
 ## Context
 
 [RFC 0009](../rfcs/0009-research-programme.md) proposed a standing research

@@ -15,9 +15,11 @@ Evidence status is independent of lifecycle and framework relation.
 
 ### Foundational canon
 
-The Raëlian source corpus that Wheel of Heaven explicitly adopts as its primary
-interpretive lens. Foundational status describes the source's role in the
-project; it does not establish external truth or consensus.
+Historical term for the dictated Messages, bounded by ADRs 0018 and 0019.
+Since ADR 0021 it denotes a source corpus and its role in the project's history,
+not authority over research conclusions. `canonical_basis` records provenance.
+Raëlism remains a major source and the founder's conviction; the investigation
+is governed by the independent-inquiry charter.
 
 ### Framework relation
 
@@ -48,10 +50,11 @@ occurred.
 
 ### Kernel
 
-The accepted claims whose framework relation is `foundational`. Research under
-the proposed programme (RFC 0009) takes the kernel as given and derives
-expectations from it. The kernel is read from the claim records and is not a
-separate list.
+The accepted claims whose framework relation is `foundational`.
+The programme derives consequences conditionally from these records.
+Kernel membership confers no immunity from adverse evidence or revision.
+The kernel is read from the claim records and is not a separate list.
+Participation in the project does not require assent to every kernel claim.
 
 ### Expectation
 

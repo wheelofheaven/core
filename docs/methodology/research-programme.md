@@ -1,8 +1,8 @@
 ---
 title: Research programme
 status: accepted
-version: 0.2.0
-last_reviewed: 2026-11-22
+version: 0.3.0
+last_reviewed: 2026-12-05
 ---
 
 # Research programme
@@ -26,10 +26,23 @@ The **kernel** is the set of `accepted` claims whose `framework_relation` is
 python3 scripts/research/programme.py kernel
 ```
 
-Research under this programme takes the kernel as given and asks what
-follows from it. A cycle does not rule on a kernel claim. It rules on
-**expectations** derived from one. Changing a kernel claim, or adding one,
-remains a founder decision by RFC and ADR.
+Research derives consequences from a specified claim conditionally: if it holds, what should follow?
+The kernel is a record of adopted starting points, not a set of propositions protected from criticism.
+A cycle rules on **expectations**; it may find evidence against the parent claim and must carry that evidence into claim review, including for foundational claims.
+Changing a claim's lifecycle or the kernel remains an explicit founder decision through the existing review, RFC and ADR process.
+A ruling records project adoption; it cannot erase an adverse finding or establish external truth.
+See [ADR 0021](../../decisions/0021-independent-inquiry.md).
+
+## Source independence
+
+Each new cycle digest must distinguish source reports, independent observations, source-dependent interpretations, and scientific analogy or compatibility.
+It must state what remains when the Raëlian reports are withheld, what loses its only support, and what adverse result would justify reviewing the parent claim.
+A result about the content or internal consistency of the Messages is not independent support for their historicity.
+Do not invent independent support to fill a gap.
+If a component has no discriminating test yet, record that limitation.
+
+The founder's personal conviction motivates inquiry but does not determine findings.
+The charter's [source-withholding exercise](../foundations/independent-inquiry.md) does not alter registered expectations, scoring rules or earlier rulings.
 
 ## The expectation
 
