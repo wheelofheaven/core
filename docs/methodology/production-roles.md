@@ -1,8 +1,8 @@
 ---
 title: Production roles
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-15
+version: 1.0.0
+last_reviewed: 2026-12-05
 ---
 
 # Production roles
@@ -62,9 +62,10 @@ Owns the artifact's prose or brief.
 
 - Write only within the scope and public label of the bound records. The test:
   every load-bearing sentence must be quotable from, or a bounded projection
-  of, a claim record. Canon-internal claims are stated directly; comparative,
-  scientific, and critical layers stay hedged — per the records, not per
-  instinct.
+  of, a claim record. Attribute source reports to their sources and distinguish
+  framework hypotheses from findings. Direct statements within an explicitly
+  identified source account do not become assertions of historical fact.
+  Comparative, scientific and critical layers follow the records' evidence.
 - Preserve irreducible differences between traditions; where a record's scope
   excludes something (routes, individual mappings, historicity), the prose
   must not gesture at it either.
