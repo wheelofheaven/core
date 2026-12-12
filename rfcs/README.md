@@ -27,4 +27,4 @@ make its proposal an accepted position or validated finding.
 | [0007](0007-reproducible-review-records.md) | Accepted | Add reproducible review records as the instrument that moves a claim beyond `scoped`, and bind them to claims in the schema |
 | [0008](0008-standing-claim-review-cycle.md) | Draft | A standing, ranked claim-review cycle with a canon passage index, insight log and contact-point register |
 | [0009](0009-research-programme.md) | Accepted | A research programme: expectations derived from the foundational claims, registered before inspection, located blind, contested, and ruled by the founder |
-| [0011](0011-passage-parallels.md) | Draft | Hold typed, reviewable records linking passages across library books, as the source of the parallels shown beside a passage |
+| [0011](0011-passage-parallels.md) | Accepted | Hold typed, reviewable records linking passages across library books, as the source of the parallels shown beside a passage |

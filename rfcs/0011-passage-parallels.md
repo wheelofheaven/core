@@ -1,6 +1,6 @@
 ---
 title: "RFC 0011: Passage parallels"
-status: draft
+status: accepted
 authors: ["zarazinsfuss"]
 created: 2026-12-06
 review_until: null
