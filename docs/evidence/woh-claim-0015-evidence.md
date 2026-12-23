@@ -17,7 +17,7 @@ condition structure and the genre objection that stands against it.
 | Element | Locator | Note |
 | --- | --- | --- |
 | The enumerated conditions: desire, unification and wisdom, the Embassy, safety guarantees | TBWTT, 'The New Commandments — Your Mission'; elaborated in ETTMTTP | The conditionality is the canon's own structure, not a corpus softening |
-| The period: Apocalypse as unveiling, coextensive with Aquarius, opening at the 1945/1946 threshold | The canon's reckoning; the astronomical anchor is `woh-claim-0003`'s | The canon's 1946 and the chronology's ~1950 boundary are reconciled in 0003's apparatus, not here |
+| The period: Apocalypse as unveiling, coextensive with Aquarius, opening at the 1945/1946 threshold | The canon's reckoning; the astronomical anchor is `woh-claim-0003`'s | The chronology uses the canon's 1946 since 0003 version 0.2.0 (ADR 0023) |
 | The content of the anticipated event: official contact, meetings, knowledge transfer | Canon narrative | Recorded at the canon's level of statement |
 
 ## Critical layer

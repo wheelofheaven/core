@@ -87,7 +87,7 @@ identify every named deity across traditions or adopt Sitchin's reconstructions.
 ### Precessional world-age chronology
 
 The foundational Wheel of Heaven model that organizes long-range history as a
-Great Year of twelve equal 2,160-year world ages, anchored by project
-convention so that the Age of Aquarius spans 1950–4110 CE. The model idealizes
+Great Year of twelve 2,160-year world ages. The Age of Aquarius spans
+1946–4106 CE, opening in the canonical year one. The model idealizes
 the observed precession cycle; its age boundaries are framework conventions,
 not astronomical events.

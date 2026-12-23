@@ -1,8 +1,8 @@
 ---
 title: Precessional world-age chronology
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-17
+version: 0.2.0
+last_reviewed: 2026-12-23
 claim_id: woh-claim-0003
 ---
 
@@ -10,11 +10,12 @@ claim_id: woh-claim-0003
 
 ## Exact proposition
 
-Wheel of Heaven organizes long-range history as a Great Year of twelve equal
-world ages of 2,160 years each — an idealization of the astronomical
-precession cycle — anchored by project convention so that the Age of Aquarius
-spans 1950–4110 CE and the cycle opens with the Age of Capricorn about
-21,810 BCE.
+Wheel of Heaven organizes long-range history as a Great Year of twelve world
+ages of 2,160 years each — an idealization of the astronomical precession
+cycle. The Age of Aquarius spans 1946–4106 CE, opening in the year the canon
+counts as the first of the new era; the cycle opens with the Age of Capricorn
+about 21,810 BCE. The earlier boundaries keep their rounded values, so the Age
+of Pisces (210 BCE–1946 CE) lasts 2,156 years.
 
 This proposition is recorded as a `model`, has framework relation
 `foundational`, and retains the reader-facing label `framework`. It is the
@@ -48,14 +49,18 @@ silently borrow the status of another:
    measured period. The equal-twelve division is inherited from astrological
    and sexagesimal tradition and is used by the project as a working
    calendar, not as a measurement.
-5. **Framework convention (anchor):** fixing the Age of Aquarius at
-   1950–4110 CE, from which all other boundaries follow arithmetically back
-   to the Age of Capricorn at circa 21,810 BCE. The anchor is motivated
+5. **Framework convention (anchor):** opening the Age of Aquarius in
+   1946 CE and ending it in 4106 CE. The boundaries before it step back in
+   2,160-year intervals from 210 BCE to the Age of Capricorn at circa
+   21,810 BCE. The anchor is motivated
    canonically, not astronomically: the canonical source reads the
    1945–1948 event cluster as the Aquarian threshold, `TBWTT-5:7` connecting
    the "Fish Gate" transition to a spring-equinox sunrise "in" Aquarius and
-   naming 1946 as significant. The corpus rounds the working boundary to
-   1950 while recording the canonical threshold reading separately. Other
+   naming 1946 as significant, and `TBWTT-5:1` calling 1946 year 1 of the
+   new era. Until version 0.1.0 the corpus rounded the working boundary to
+   1950; [ADR 0023](../../decisions/0023-aquarius-opens-in-1946.md) replaced
+   that rounding with the canonical year and accepted the four-year shorter
+   Age of Pisces. Other
    systems anchor the Aquarian onset anywhere from the twentieth to the
    twenty-seventh century.
 
@@ -81,8 +86,9 @@ The inspected Wheel digitization of *The Book Which Tells the Truth*
 includes `TBWTT-5:7`, reporting the "Fish Gate" as "the passage into the new
 era of Aquarius," describing the sun rising on the day of the spring equinox
 "in" Aquarius, and stating that a 1946 birth "is not by chance." This
-establishes what the canonical source reports about the age transition. It
-does not establish an astronomical boundary year.
+establishes what the canonical source reports about the age transition, and
+`TBWTT-5:1` supplies the year the corpus uses. Neither establishes an
+astronomical boundary year.
 
 ### Astronomical and historical context
 
@@ -135,8 +141,8 @@ This claim does not by itself establish:
 - that age boundaries correspond to astronomical events;
 - astral influence of any kind — the framework reads the zodiac as a
   calendar, not as causation;
-- the canonical calendar's year-one (1946) as anything other than a source
-  report;
+- the canonical calendar's year one (1946) as an astronomically computed
+  boundary;
 - claim `woh-claim-0001` or any comparative identity claim.
 
 ## Revision triggers
