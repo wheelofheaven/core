@@ -66,7 +66,8 @@
   "controlling_document": "../../docs/framework/contact-reports-provenance.md",
   "public_derivatives": [
     "wheelofheaven/data-content:wiki/rael.md",
-    "wheelofheaven/data-content:articles/the-religion-of-religions.md"
+    "wheelofheaven/data-content:articles/the-religion-of-religions.md",
+    "wheelofheaven/data-content:wiki/puy-de-lassolas-encounter.md"
   ],
   "last_reviewed": "2026-08-16"
 }

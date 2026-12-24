@@ -28,3 +28,4 @@ make its proposal an accepted position or validated finding.
 | [0008](0008-standing-claim-review-cycle.md) | Draft | A standing, ranked claim-review cycle with a canon passage index, insight log and contact-point register |
 | [0009](0009-research-programme.md) | Accepted | A research programme: expectations derived from the foundational claims, registered before inspection, located blind, contested, and ruled by the founder |
 | [0010](0010-independent-inquiry.md) | Accepted | Separate the research hypothesis, source provenance and authorial conviction; preserve independent use and revise source-dependent claims |
+| [0011](0011-passage-parallels.md) | Accepted | Hold typed, reviewable records linking passages across library books, as the source of the parallels shown beside a passage |

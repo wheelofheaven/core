@@ -1,4 +1,11 @@
-# Wheel of Heaven Core
+<p align="center">
+  <a href="https://github.com/wheelofheaven/core#readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="Wheel of Heaven Core: what we claim, why, and what would change it" src=".github/assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
 Wheel of Heaven Core is the durable research corpus and conceptual
 specification behind the Wheel of Heaven project.

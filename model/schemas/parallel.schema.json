@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/wheelofheaven/core/model/schemas/parallel.schema.json",
+  "title": "Passage parallels (RFC 0011)",
+  "type": "object",
+  "required": ["format_version", "parallels"],
+  "additionalProperties": false,
+  "properties": {
+    "format_version": {"type": "string"},
+    "description": {"type": "string"},
+    "parallels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "title", "passages", "summary", "differences", "status", "created"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^woh-par-[0-9]{4}$"},
+          "type": {"enum": ["shared-motif", "quotation", "retelling", "allusion", "contrast", "parallel"]},
+          "title": {"type": "string", "minLength": 3},
+          "passages": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "additionalProperties": false,
+              "properties": {
+                "ref": {"type": "string", "pattern": "^[A-Z][A-Z0-9-]*-[^-\\s]+$"},
+                "role": {"type": "string"}
+              }
+            }
+          },
+          "summary": {"type": "string", "minLength": 20},
+          "differences": {"type": "string", "minLength": 20},
+          "claims": {"type": "array", "items": {"type": "string", "pattern": "^woh-claim-[0-9]{4}$"}},
+          "basis": {"type": "string"},
+          "status": {"enum": ["proposed", "reviewed", "rejected"]},
+          "created": {"type": "string", "format": "date"},
+          "reviewed": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

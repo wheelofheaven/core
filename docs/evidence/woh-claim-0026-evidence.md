@@ -32,7 +32,7 @@ and `contested`.
 
 ## Dependency summary
 
-- Depends on 0015; the boundary reconciliation (1945/1946/1950) lives in
-  the 0003 apparatus.
+- Depends on 0015; the relation of the 1945 threshold to
+  the 1946 opening lives in the 0003 apparatus.
 - No intervention is asserted; no date-matched pattern-extension is
   licensed — each would-be instance needs its own record or none.
