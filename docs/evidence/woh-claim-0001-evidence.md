@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: Elohim-civilization hypothesis"
 status: draft
-version: 0.3.0
-last_reviewed: 2026-11-22
+version: 0.4.0
+last_reviewed: 2026-12-05
 claim_id: woh-claim-0001
 ---
 
@@ -18,15 +18,18 @@ Locators use Wheel `refId`s: `TBWTT` = *The Book Which Tells the Truth*
 `DEU`/`PSA` = the in-house biblical text. Hebrew is quoted from the inspected
 project representation.
 
-## Subclaim A — the canonical contact report
+## Subclaim A — the Raëlian contact report as provenance
 
-The foundational proposition rests first on what the Raëlian source *reports*,
-which is distinct from whether the report is historical. The report layer is
-now recorded as its own `source_report` claim,
-[`woh-claim-0070`](../framework/canonical-contact-report.md), on which this
-claim depends; its passage rows (`TBWTT-1:53`, `TBWTT-2:5`) live in the
-[`woh-claim-0070` evidence map](woh-claim-0070-evidence.md). The subclaim
-letters B–D below are retained unchanged.
+The Raëlian account is recorded as the `source_report` claim
+[`woh-claim-0070`](../framework/canonical-contact-report.md), with its passage rows in the
+[0070 evidence map](woh-claim-0070-evidence.md).
+[ADR 0021](../../decisions/0021-independent-inquiry.md) removes the report as a mandatory dependency of the hypothesis, while preserving it as provenance and currently recorded support.
+The historical B–D letters below remain unchanged.
+
+With the Raëlian reports withheld, the textual observations in B remain inspectable, but their identification with an off-world civilization still requires argument.
+The current C row expressly records no independent attestation; D supplies scientific context, not a demonstration of terrestrial life engineering.
+Thus source independence is a requirement of the investigation, not an evidential achievement conferred by the new dependency model.
+The rows and adverse findings below have not been rescored.
 
 ## Subclaim B — identifying the reported beings with biblical `Elohim`
 

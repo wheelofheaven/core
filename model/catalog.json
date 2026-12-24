@@ -2,12 +2,12 @@
   "$schema": "./schemas/catalog.schema.json",
   "catalog_version": "0.1.0",
   "status": "draft",
-  "last_reviewed": "2026-10-14",
+  "last_reviewed": "2026-12-05",
   "claims": [
     {
       "id": "woh-claim-0001",
       "title": "Elohim-civilization hypothesis",
-      "version": "0.2.2",
+      "version": "1.0.0",
       "lifecycle": "accepted",
       "claim_kind": "hypothesis",
       "framework_relation": "foundational",

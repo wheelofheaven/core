@@ -1,18 +1,22 @@
 ---
 title: Epistemic principles
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-02
+version: 1.0.0
+last_reviewed: 2026-12-05
 ---
 
 # Epistemic principles
 
-## Declared lens
+## Independent investigation
 
-Wheel of Heaven adopts the Raëlian source corpus as its foundational canon and
-interpretive centre. This stance must be stated plainly. It must never be
-smuggled into empirical, philological, or historical claims as if those fields
-had already established the canon's account.
+The [independent-inquiry charter](independent-inquiry.md) governs the project.
+Wheel of Heaven investigates the parent-civilization hypothesis; no source or personal conviction determines the conclusions.
+Raëlism is a major source and the founder's declared position, and remains open to source criticism.
+The bounded canon of dictated Messages identifies what a source says, not which account of reality must prevail.
+A framework premise is adopted for investigation and remains revisable.
+
+Withholding a source must leave the methods and reusable observations available.
+It may leave some hypotheses without support; record that loss instead of claiming independence by assertion.
 
 ## Orthogonal status
 

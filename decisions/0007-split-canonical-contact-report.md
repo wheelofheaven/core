@@ -12,6 +12,8 @@ related_rfcs:
 
 # ADR 0007: Split the canonical contact report out of claim 0001 (option 3)
 
+> Current amendment: [ADR 0021](0021-independent-inquiry.md) changes the project-wide stance, the 0001-to-0070 dependency and the interpretation of conditional kernel derivation as specified there. The historical decision below is preserved.
+
 ## Context
 
 The research question

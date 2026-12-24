@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0001",
   "title": "Elohim-civilization hypothesis",
-  "version": "0.2.2",
+  "version": "1.0.0",
   "lifecycle": "accepted",
   "statement": "The beings Wheel of Heaven identifies as the Elohim were a technologically advanced biological civilization from elsewhere and were responsible for designing terrestrial life, including humanity.",
   "claim_kind": "hypothesis",
@@ -45,9 +45,7 @@
       "note": "../../source-notes/lets-welcome-the-extraterrestrials.md"
     }
   ],
-  "dependencies": [
-    "woh-claim-0070"
-  ],
+  "dependencies": [],
   "alternatives": [
     {
       "id": "alt-0001-theological",
@@ -67,7 +65,7 @@
     }
   ],
   "revision_triggers": [
-    "The canonical contact report record (woh-claim-0070) materially changes.",
+    "Source criticism changes the support supplied by the Raëlian contact report (woh-claim-0070); reassess that support without treating the report as a necessary premise of the hypothesis.",
     "The identification of biblical Elohim with the reported civilization changes independently of the biological-civilization proposition.",
     "A reproducible review materially changes the relevant philological, historical, biological, or source-critical evidence map.",
     "A review of the biblical-identification or design-of-life subclaims advances toward reviewed, triggering the full four-way decomposition deferred by ADR 0007.",
@@ -83,5 +81,5 @@
     "wheelofheaven/data-content:wiki/intelligent-design.md",
     "wheelofheaven/data-content:wiki/ancient-astronaut-hypothesis.md"
   ],
-  "last_reviewed": "2026-11-22"
+  "last_reviewed": "2026-12-05"
 }

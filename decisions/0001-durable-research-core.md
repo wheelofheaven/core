@@ -12,6 +12,8 @@ related_rfcs:
 
 # ADR 0001: Durable research core
 
+> Current amendment: [ADR 0021](0021-independent-inquiry.md) changes the project-wide stance, the 0001-to-0070 dependency and the interpretation of conditional kernel derivation as specified there. The historical decision below is preserved.
+
 ## Context
 
 Wheel of Heaven has mature source, content, publication, API, and documentation

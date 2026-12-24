@@ -1,8 +1,8 @@
 ---
 title: Claim model
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-02
+version: 1.0.0
+last_reviewed: 2026-12-05
 ---
 
 # Claim model
@@ -34,7 +34,9 @@ the primary kind of its exact proposition; the prose must expose transitions.
 | `contextual` | Supplies relevant philological, historical, or scientific context without becoming a framework premise |
 | `critical` | Challenges, limits, or offers an alternative to a framework claim |
 
-Framework relation is not evidence strength.
+Framework relation is not evidence strength or a condition of participation.
+Every foundational proposition remains open to criticism and revision under
+[the independent-inquiry charter](../foundations/independent-inquiry.md).
 
 ## Lifecycle
 

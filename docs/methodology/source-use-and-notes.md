@@ -1,8 +1,8 @@
 ---
 title: Source use and source notes
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-02
+version: 1.0.0
+last_reviewed: 2026-12-05
 ---
 
 # Source use and source notes
@@ -56,3 +56,9 @@ Machine-readable claim records use source roles such as `canonical_basis`,
 `primary_text`, `scholarly_context`, `scientific_context`, `comparative`, and
 `critical`. These roles describe the use in that claim, not the source's
 inherent quality.
+
+Under ADR 0021, `canonical_basis` identifies provenance in the dictated Messages;
+it confers no authority to determine a claim's truth.
+Source tier numbers are organizational roles, not evidence rankings.
+A report can motivate a hypothesis without being a necessary premise of its truth.
+Record genuine inferential dependencies separately from the history of an idea.

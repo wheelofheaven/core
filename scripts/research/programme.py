@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Instruments for the research programme proposed in RFC 0009.
 
-  kernel           list the claims research takes as given
+  kernel           list adopted starting claims for conditional investigation
   status           scoreboard of expectations by ruling, discrimination, novelty
   next-id          print the next free woh-exp id
   brief ID         print the Locator's brief for one expectation
