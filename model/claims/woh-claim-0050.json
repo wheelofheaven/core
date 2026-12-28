@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0050",
   "title": "The Number of Man as generation count",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "Per the canon's third book, the number 666 of Revelation 13:18 is read not as a coded name but as a count: the number of human generations from the creation of the first finalized humans in the laboratories to the 1945 nuclear threshold — tying the Apocalypse's most notorious cipher to the era-opening of woh-claim-0031; the reading is canon-explicit, and its arithmetic dependence on the corpus's chronology is declared rather than hidden.",
+  "statement": "Per the canon's third book, the number 666 of Revelation 13:18 is read not as a coded name but as a count: the number of human generations from the creation of the first finalized humans in the laboratories to the 1945 nuclear threshold — tying the Apocalypse's most notorious cipher to the era-opening of woh-claim-0031; the reading is canon-explicit, and its arithmetic dependence on the corpus's chronology is declared: at the third book's 20 years to a generation the count reaches back 13,320 years from 1945, to about 11,375 BCE, at the threshold of the Age of Leo.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -17,10 +17,11 @@
     "includes": [
       "The canonical reading: 666 as generation count from creation to the threshold, as the third book states it",
       "The chronology coupling: the count's arithmetic runs against the age-lattice of woh-claim-0003 and the threshold of woh-claim-0031, and the record declares the dependence",
+      "The sum in public prose, marked as the corpus's own: 666 generations of 20 years (LWTE-2:208-209) before 1945 give about 11,375 BCE, in the last centuries of the Age of Virgo, some 365 years before the Age of Leo opens in 11,010 BCE",
       "The contrast the canon draws: the count reading against the name-cipher tradition (gematria on Nero and its successors), with the mainstream account preserved"
     ],
     "excludes": [
-      "Verification arithmetic in prose; generation-length assumptions vary and the corpus does not publish a computation as if it were the canon's",
+      "The sum presented as a verification of the reading, or as the canon's own date",
       "The name-cipher scholarship as target; the Nero gematria remains the mainstream account of the text's composition-era meaning",
       "Extension to other apocalyptic numbers without records",
       "Any eschatological date-setting, excluded here as in woh-claim-0015"
@@ -29,7 +30,7 @@
   "source_references": [
     {
       "source_id": "lets-welcome-the-extraterrestrials",
-      "locator": "The third book's 666-as-generations reading",
+      "locator": "LWTE-2:208-209 (666 generations of 20 years; the first humans created some 13,000 years ago)",
       "role": "canonical_basis",
       "access": "project_digitization"
     },
@@ -57,11 +58,11 @@
   "revision_triggers": [
     "Claim woh-claim-0003 or woh-claim-0031 is revised or retired.",
     "The canon's fuller context changes the reading.",
-    "Public prose begins publishing verification arithmetic or extending to other apocalyptic numbers, both of which this record excludes."
+    "Public prose begins presenting the sum as a verification or extending to other apocalyptic numbers, both of which this record excludes."
   ],
   "controlling_document": "../../docs/framework/number-of-man.md",
   "public_derivatives": [
     "wheelofheaven/data-content:wiki/number-of-man.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

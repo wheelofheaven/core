@@ -497,7 +497,7 @@
     {
       "id": "woh-claim-0050",
       "title": "The Number of Man as generation count",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -577,7 +577,7 @@
     {
       "id": "woh-claim-0058",
       "title": "The monument-attribution posture",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "contextual",

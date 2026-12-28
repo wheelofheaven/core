@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The monument-attribution posture"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0058
 ---
 
@@ -24,9 +24,9 @@ Serves [`woh-claim-0058`](../framework/monument-attribution-posture.md).
 ## The independence declaration
 
 The corpus's chronology stands on 0003's precessional anchors and
-survives the failure of every row above. Age-lattice touches are
-consonance, never support — the distinction that keeps the corpus from
-mortgaging its chronology to disputes it cannot decide.
+survives the failure of any row above. A monument may be argued from as a
+sign of its age, labelled as the corpus's reading, with the mainstream
+dating stated in full beside it (ADR 0025).
 
 Critical: genre-gravity (distance-with-coverage is coverage);
 mainstream-sufficiency (no registration deserved at all). Deps 0003. No

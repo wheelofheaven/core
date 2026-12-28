@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0058",
   "title": "The monument-attribution posture",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The corpus's posture toward the alternative-archaeology complex — lost-builder attributions, monument redatings, astronomical-alignment theses (the Orion correlation and the Sphinx redating as the strongest cases), and sacred-geometry readings — is per-site registration at each thesis's own grade, with mainstream archaeology's accounts and the skeptical archaeoastronomy controls carried in full; no site or alignment is evidence for the framework, whose chronology (woh-claim-0003) stands on its own anchors and leans on no redating.",
+  "statement": "The corpus's posture toward the alternative-archaeology complex — lost-builder attributions, monument redatings, astronomical-alignment theses (the Orion correlation and the Sphinx redating as the strongest cases), and sacred-geometry readings — is per-site registration at each thesis's own grade, with mainstream archaeology's accounts and the skeptical archaeoastronomy controls carried in full; a monument may be read as a sign of its age and argued from as such, at the grade of the thesis concerned, while the framework's chronology (woh-claim-0003) stands on its own anchors and depends on no single site or redating.",
   "claim_kind": "interpretation",
   "framework_relation": "contextual",
   "evidence_status": [
@@ -17,11 +17,11 @@
     "includes": [
       "Per-site discipline: each thesis carried at its own grade in its own entry (the Orion correlation and Sphinx redating as inferred registrations of external theses; lost-builder generalizations and sacred-geometry as speculative), never merged into one 'ancient mysteries' mass",
       "The controls carried in full: mainstream archaeology's dating and construction accounts, and the skeptical archaeoastronomy literature (Krupp's critiques above all), preserved at strength on every site",
-      "The independence declaration, which is the posture's point: the corpus's chronology stands on the precessional anchors of woh-claim-0003 and would survive the failure of every thesis in this cluster",
-      "Where a thesis touches the corpus's age-lattice (a Leo-era monument reading), the touch is registered as consonance, never as support"
+      "The independence declaration, which is the posture's point: the corpus's chronology stands on the precessional anchors of woh-claim-0003 and would survive the failure of any thesis in this cluster",
+      "Where a thesis touches the corpus's age-lattice (the Great Sphinx in the Age of Leo is the model case), the corpus may argue from it as a sign of the age, labelled as its own reading, with the archaeologists' dating and their reasons stated in full beside it"
     ],
     "excludes": [
-      "Any site, alignment, or redating as evidence for the framework",
+      "Any site, alignment, or redating presented as proof of the framework, or without the archaeologists' dating",
       "Endorsement of the alternative-archaeology genre's methods or its lost-civilization narratives",
       "Construction-impossibility arguments, which the corpus does not make",
       "Adjudication of ongoing excavation disputes; the entries register, the diggers decide"
@@ -70,7 +70,7 @@
   "revision_triggers": [
     "Claim woh-claim-0003 is revised or retired.",
     "A registered thesis is decisively resolved in either direction — the entry moves, and consonance claims move with it.",
-    "Public prose begins citing a site as support or making construction-impossibility arguments, both of which this record excludes."
+    "Public prose begins presenting a site as proof, omitting the mainstream dating, or making construction-impossibility arguments, all of which this record excludes."
   ],
   "controlling_document": "../../docs/framework/monument-attribution-posture.md",
   "public_derivatives": [
@@ -81,5 +81,5 @@
     "wheelofheaven/data-content:wiki/sacred-geometry.md",
     "wheelofheaven/data-content:wiki/list-of-megalithic-sites.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

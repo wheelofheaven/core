@@ -33,3 +33,5 @@ superseding ADR and update both records; accepted history is not rewritten.
 | [0021](0021-independent-inquiry.md) | Accepted | Independent inquiry around the parent-civilization hypothesis; Raëlism as source and authorial conviction, source-withholding discipline, claim 0001 dependency migration |
 | [0022](0022-passage-parallels-adoption.md) | Accepted | Adopt RFC 0011 (passage parallels); seed records woh-par-0001–0006 reviewed; the two seed source sheets and the Library sheets link approved |
 | [0023](0023-aquarius-opens-in-1946.md) | Accepted | The Age of Aquarius runs 1946–4106 CE; Pisces ends in 1946 (2,156 years); earlier ages unchanged; the 1950 rounding is dropped. woh-claim-0003 to 0.2.0 |
+| [0024](0024-the-keys-and-later-messages.md) | Proposed | "The Keys" (`ETTMTTP-3`) and the messages of March 14, 1978 and December 13, 1997 are Messages; Raël's narration, answers and essays stay outside the canon |
+| [0025](0025-monuments-and-the-generation-count.md) | Proposed | A monument may be argued from as a sign of its age, never as proof; the 666-generation sum (about 11,375 BCE) may be given as the corpus's own. woh-claim-0050 and 0058 to 0.2.0 |
