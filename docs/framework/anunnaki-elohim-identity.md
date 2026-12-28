@@ -47,7 +47,8 @@ to humans, conflict among divine actors, flood decisions, and a warning or
 preservation figure.
 
 The inspected Wheel translation of *Atra-ḫasīs* records at
-`ATRA-WOH-I:195` that humankind is to bear the labor of the gods. This is a
+`ATRA-WOH-I:o.iii.9-11` that the human being is to bear the yoke and
+carry the basket. This is a
 relevant textual observation for comparison. It does not name the Elohim or
 establish collective identity.
 

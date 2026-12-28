@@ -1,13 +1,13 @@
 {
   "format_version": "0.1.0",
-  "description": "Passage parallels between library books (RFC 0011). Addresses are {catalog code}-{locator} (GEN-WOH-6:13, ATRA-WOH-II:vii.5). Only the founder moves a record out of 'proposed'.",
+  "description": "Passage parallels between library books (RFC 0011). Addresses are {catalog code}-{locator} (GEN-WOH-6:13, ATRA-WOH-II:vii.391). Only the founder moves a record out of 'proposed'.",
   "parallels": [
     {
       "id": "woh-par-0001",
       "type": "shared-motif",
       "title": "A decision to destroy humankind",
       "passages": [
-        {"ref": "ATRA-WOH-II:vii.5", "role": "decree"},
+        {"ref": "ATRA-WOH-II:vii.391", "role": "decree"},
         {"ref": "FLS-WOH-C:23", "role": "decree"},
         {"ref": "GEN-WOH-6:13", "role": "decree"},
         {"ref": "GEN-WOH-6:17", "role": "decree"},
@@ -46,8 +46,8 @@
       "type": "shared-motif",
       "title": "The first human made from earth and something of the gods",
       "passages": [
-        {"ref": "ATRA-WOH-I:212"},
-        {"ref": "ATRA-WOH-I:225"},
+        {"ref": "ATRA-WOH-I:o.iii.24"},
+        {"ref": "ATRA-WOH-AS:iv.5"},
         {"ref": "ENUM-WOH-VI:33"},
         {"ref": "GEN-WOH-2:7"},
         {"ref": "QUR-WOH-15:28"}

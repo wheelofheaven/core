@@ -15,7 +15,7 @@ and `contested`.
 
 | Feature | Song of the Hoe / Enki-Ninmah | Atrahasis | Genesis 2 |
 | --- | --- | --- | --- |
-| Shaped from earth | Yes (metadata_only, anthology) | Clay + slain god (ATRA-WOH-I:223–225, project digitization) | Dust from the ground (GEN-WOH-2:7) |
+| Shaped from earth | Yes (metadata_only, anthology) | Clay + slain god (ATRA-WOH-I:o.iii.22–27, project digitization) | Dust from the ground (GEN-WOH-2:7) |
 | On purpose | Yes | Explicit: labor-relief motive (I:194–195, the yoke) | Placed "to work it and keep it" (2:15) — **motive differs**, per the 0002 map's preserved finding |
 | The maker in the made | — | "That god and man may be mixed together in the clay" | Breath, not substance |
 

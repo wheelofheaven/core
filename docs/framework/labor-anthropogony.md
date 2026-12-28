@@ -29,7 +29,7 @@ arrival, grounding-first, rather than repeat the reverse pilot.
 ## The inherited discipline
 
 This record extends the labor row the `woh-claim-0002` apparatus already
-anchors (`ATRA-WOH-I:195`), and inherits that map's findings as
+anchors (`ATRA-WOH-I:o.iii.9-11`), and inherits that map's findings as
 constraints: Genesis's motive **differs** from Atrahasis's labor-relief
 (the 0002 map's own row says so, and this record preserves it), and the
 step from shared structure to shared referent is supplied by the

@@ -32,6 +32,9 @@ The inspected project representation at `ATRA-WOH-I:195` reads:
 “let man bear the labor of the gods.” Its transliteration is recorded as
 `a-wi-lum li-iš-ši du-ul-li i-li`.
 
+(Text of version 1 of the project translation, inspected 2026-08-02. Version 2
+follows another copy, BM 78257, where the passage is `ATRA-WOH-I:o.iii.9-11`.)
+
 The surrounding project apparatus treats the line as part of a sequence in
 which a primeval human is created to assume divine labor.
 

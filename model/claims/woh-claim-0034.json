@@ -17,7 +17,7 @@
     "includes": [
       "The textual convergence at its own strength: made-from-earth, on-purpose, to-labor, across the four named text-families — most held in project digitization",
       "The Atrahasis distinctive: the slaughtered god's flesh, blood, and intelligence in the clay, read as the tradition's own statement that the made being carries its makers' substance",
-      "The memory reading, inferred: the convergence as transformed memory of purposive creation, engaging the labor row already anchored in the woh-claim-0002 apparatus (ATRA-WOH-I:195)",
+      "The memory reading, inferred: the convergence as transformed memory of purposive creation, engaging the labor row already anchored in the woh-claim-0002 apparatus (ATRA-WOH-I:o.iii.9-11)",
       "The boundary against 0002: this record reads the anthropogony structure; collective identity across traditions remains 0002's separate burden"
     ],
     "excludes": [
@@ -30,7 +30,7 @@
   "source_references": [
     {
       "source_id": "atrahasis",
-      "locator": "ATRA-WOH-I:194-195 (the yoke and the labor of the gods); I:223-225 (the slaughtered god in the clay; 'that god and man may be mixed together in the clay')",
+      "locator": "ATRA-WOH-I:o.iii.9-11 (the yoke and the basket); I:o.iii.22-27 (the slaughtered god in the clay; 'so that god and man are mixed together in the clay')",
       "role": "primary_text",
       "access": "project_digitization"
     },
