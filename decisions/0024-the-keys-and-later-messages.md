@@ -86,8 +86,13 @@ dictated.
 - Encyclopedia pages, the timeline and the documentation site: wording that
   calls "The Keys" Raël's own text, or places the two later texts outside
   the Messages, is changed.
-- `source-notes/extraterrestrials-took-me-to-their-planet.md`: state the
+- `source-notes/extraterrestrials-took-me-to-their-planet.md` states the
   standing of chapter 3.
+- ADR 0014, decision 7, which removed the message of March 14, 1978 because
+  its publication could not be traced, is superseded: it is printed in the
+  2005 edition, p. 357.
+- The four-lens Genesis (`data-library`, `genesis-woh/lenses`): canon map
+  1.3.0 gives chapter 3 the standing `canon`; five published notes change.
 - The access note for the 2005 edition: the two later texts are under
   copyright and are quoted, not reproduced.
 

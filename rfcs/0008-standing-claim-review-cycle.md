@@ -128,8 +128,9 @@ Each cycle produces one RFC 0007 review record,
 `docs/reviews/woh-claim-NNNN-review-MMMM.md`, with these components:
 
 1. **Canon re-read.** Every canonical locator opened and quoted, voices kept
-   apart: Yahweh's dictation (TBWTT), the narrated revelations (ETTMTTP,
-   LWTE 2), Raël's commentary (LWTE 1), third-party essays (LWTE 4,
+   apart: dictation (TBWTT; Yahweh's speech in ETTMTTP 2; ETTMTTP 3, through
+   Raël; the Elohim's words in LWTE 2; the messages of 1978 and 1997), Raël's
+   narration (ETTMTTP 1–2, LWTE 2), Raël's commentary (LWTE 1, 3), third-party essays (LWTE 4,
    Terrusse). A claim that summarizes the canon is checked against the
    quotation.
 2. **Source access.** Each `metadata_only` reference is opened, replaced, or

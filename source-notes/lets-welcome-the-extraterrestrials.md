@@ -22,8 +22,8 @@ Access is limited to the passages listed under "Verification log".
 
 ## Source type and purpose
 
-This is the third Raëlian book (1979). Its author is Raël, and it is
-treated as canon. Unlike the two dictated messages, it is not a report of
+This is the third Raëlian book (1979). Its author is Raël. Only the words
+of the Elohim that chapter 2 reports are canon (ADR 0018, 0019). Unlike the two dictated messages, it is not a report of
 a contact. It is a compilation in several voices:
 
 | Chapter (French title, per digitization) | Voice structure, as inspected |
@@ -33,8 +33,8 @@ a contact. It is a compilation in several voices:
 | 3 *Une Religion Athée* | A continuous essay in Raël's own voice, signed "RAEL" with the movement's Geneva address (`LWTE-3:88`) |
 | 4 *Commentaires et Témoignages de Raëliens* | Signed contributions by Raëlians, not by Raël. Marcel Terrusse's essay *Le Raëlisme sous l'œil de la science* runs `LWTE-4:1–79` in three sections (I `4:1–25`; II, the new history of humanity, `4:26–58`, whose continental-breakup passage `4:26–46` is the one `woh-claim-0071` cites; III, the Raëlian baptism, `4:59–79`); a second Terrusse piece begins at `4:95` (the gene-synthesis testimony at `4:129`, cited by `woh-claim-0074`). Inspected 2026-11-11 in the data-library chapter file |
 
-**Voice rule (founder direction, 2026-11-08):** Raël's own commentary
-voice in this book is canon. Every use must be labelled as Raël's
+**Voice rule (ADR 0018, which replaces the direction of 2026-11-08):**
+Raël's own commentary voice in this book is not canon. Every use must be labelled as Raël's
 commentary voice, distinct from the dictated messages
 (`the-book-which-tells-the-truth`,
 `extraterrestrials-took-me-to-their-planet`). The weight of chapter 4's

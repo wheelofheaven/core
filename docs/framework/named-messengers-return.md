@@ -35,9 +35,9 @@ A `source_report`, `contextual`, `direct`.
 
 ## The voice rule
 
-Founder direction (2026-11-08): Raël's own commentary voice in the third
-book is canon, but every use is marked as commentary, distinct from the
-dictated messages. Joseph Smith is therefore "named by Raël among the
+Raël's own commentary voice in the third book is not canon (ADR 0018, which
+replaced the direction of 2026-11-08). Every use is marked as commentary,
+distinct from the dictated messages. Joseph Smith is therefore "named by Raël among the
 envoys". He is never seated at the table, and no figure is given an
 ordinal. The table lists only those the text places there.
 

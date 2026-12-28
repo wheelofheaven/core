@@ -66,6 +66,8 @@ The founder directed, on 2026-11-10:
 7. **The 14 March 1978 message** quoted by the cosmic-competition entry,
    which is not in the three canonical books and whose publication could
    not be traced, is removed with the section built on it.
+   *(Superseded 2026-12-29 by ADR 0024: the message is printed in the
+   one-volume edition of 2005, p. 357, and counts as a Message.)*
 
 Also directed on 2026-11-10: the Sendy pages do not assume that the
 Message depends on Sendy, and do not argue independence from the

@@ -15,7 +15,7 @@ Evidence status is independent of lifecycle and framework relation.
 
 ### Foundational canon
 
-Historical term for the dictated Messages, bounded by ADRs 0018 and 0019.
+Historical term for the dictated Messages, bounded by ADRs 0018, 0019 and 0024.
 Since ADR 0021 it denotes a source corpus and its role in the project's history,
 not authority over research conclusions. `canonical_basis` records provenance.
 Raëlism remains a major source and the founder's conviction; the investigation
