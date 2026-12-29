@@ -1,7 +1,7 @@
 ---
 title: The prophet sequence
 status: accepted
-version: 0.1.1
+version: 0.1.2
 last_reviewed: 2026-11-08
 claim_id: woh-claim-0038
 ---
@@ -47,6 +47,11 @@ lists (`LWTE-1:87`, `LWTE-3:27`, `LWTE-3:82`). The LWTE passages are
 Raël's commentary voice, not dictated message, and are marked as such
 wherever they are used. The statement, scope, label and alternatives are
 unchanged. Per-figure naming is carried by `woh-claim-0077`.
+
+## Revision 0.1.2 (2026-12-29): role only
+
+The third book's lists are Raël's commentary and no longer stand as canonical
+basis (ADR 0018). The statement, scope, label and alternatives are unchanged.
 
 ## Revision triggers
 

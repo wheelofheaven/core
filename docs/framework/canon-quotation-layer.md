@@ -1,7 +1,7 @@
 ---
 title: The canon's quotation layer
 status: accepted
-version: 0.2.0
+version: 0.3.0
 last_reviewed: 2026-12-29
 claim_id: woh-claim-0066
 ---
@@ -16,7 +16,9 @@ preserved *Élohim* plural, and the literal operational register are
 the textual layer through which *The Book Which Tells the Truth*
 cites scripture. The narrative of the 1973 contact mentions a Bible and
 names no edition; Dhorme's stands in the bibliography of the first
-printing, as reported by Maridor (2009). A checkable textual fact —
+printing, as reported by Maridor (2009), and an editorial note in the
+English edition of 2005 (p. 379, note 24) says that it was the Bible Raël had
+with him. A checkable textual fact —
 the marker instance is verified in the project digitization.
 
 An `empirical_observation`, `contextual`, `direct`.

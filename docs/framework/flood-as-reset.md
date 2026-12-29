@@ -1,7 +1,7 @@
 ---
 title: The Flood as a contested decision
 status: accepted
-version: 0.2.0
+version: 0.3.0
 last_reviewed: 2026-11-21
 claim_id: woh-claim-0010
 ---
@@ -13,8 +13,10 @@ claim_id: woh-claim-0010
 In the canon, the Elohim home world decides to destroy all life on Earth.
 The exiled creators, Lucifer's group, act against that decision and
 preserve Noah, a few humans and a living cell of each species aboard a
-craft in orbit. After the event the Council resolves never again to
-destroy humanity and helps re-implant the preserved life. The reset is
+craft in orbit. After the event the creators
+promise never to try to destroy humanity (TBWTT 2:66), and the Elohim swear
+never again to try to suppress it (ETTMTTP 3:219). In Raël's narration (LWTE
+2:28) the Council takes this decision and helps re-implant the preserved life. The reset is
 the outcome of a decision and its circumvention, not the content of the
 decision.
 
@@ -59,7 +61,8 @@ the Council's decision is destruction, not reset.
      restored (2:68). The people of the planet are afraid on learning
      that life survived (2:74).
    - *Let's Welcome the Extraterrestrials* 2:25–28 (the "New
-     Revelations", Raël's narration of the 1975 account): Satan brings
+     Revelations", Raël's narration of the 1975 account, not dictated and so not
+     canon, ADR 0019): Satan brings
      evidence of human violence before the Council of the Eternals, and
      Yahweh decides total destruction (2:25–26). Lucifer's group helps
      Noah build the orbiting craft with "a few men and women and the

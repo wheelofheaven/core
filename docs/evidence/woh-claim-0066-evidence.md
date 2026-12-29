@@ -1,7 +1,7 @@
 ---
 title: "Evidence map: The canon's quotation layer"
 status: draft
-version: 0.2.0
+version: 0.3.0
 last_reviewed: 2026-12-29
 claim_id: woh-claim-0066
 ---
@@ -27,7 +27,9 @@ identification at corpus-claim rather than per-quotation strength.
 
 ## The provenance clause
 
-The narrative mentions a Bible and names no edition. Steve Maridor's
+The narrative mentions a Bible and names no edition. An editorial note in the
+English edition of 2005 (p. 379, note 24) names it: "the French bible by Edouard
+Dhorme, the one that Rael had with him during his encounter". Steve Maridor's
 thesis (Neuchâtel, 2009, p. 83) reports that the first printing's
 bibliography has one title, Dhorme's Pléiade Bible. The printing itself has
 not been inspected.

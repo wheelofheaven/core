@@ -97,7 +97,7 @@
     {
       "id": "woh-claim-0010",
       "title": "The Flood as a contested decision",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -187,7 +187,7 @@
     {
       "id": "woh-claim-0019",
       "title": "The antediluvian civilization",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -297,7 +297,7 @@
     {
       "id": "woh-claim-0030",
       "title": "The created creators",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -347,7 +347,7 @@
     {
       "id": "woh-claim-0035",
       "title": "The canon as serial dictation",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "contextual",
@@ -377,7 +377,7 @@
     {
       "id": "woh-claim-0038",
       "title": "The prophet sequence",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -497,7 +497,7 @@
     {
       "id": "woh-claim-0050",
       "title": "The Number of Man as generation count",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -617,7 +617,7 @@
     {
       "id": "woh-claim-0062",
       "title": "The Sodom strike",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -657,7 +657,7 @@
     {
       "id": "woh-claim-0066",
       "title": "The canon's quotation layer",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "lifecycle": "accepted",
       "claim_kind": "empirical_observation",
       "framework_relation": "contextual",
@@ -767,7 +767,7 @@
     {
       "id": "woh-claim-0077",
       "title": "The canon's named messengers and their expected return",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "source_report",
       "framework_relation": "contextual",

@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0030",
   "title": "The created creators",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "Per the canon, the Elohim were themselves created: their civilization discovered that it too was the product of designers from elsewhere, who were created in turn — an unbounded chain of creation with no first creator, coherent with the infinite cosmos of woh-claim-0023; the corpus deploys the chain as the framework's answer to the who-designed-the-designer regress objection, converting the regress from a refutation into the canon's own cosmological structure.",
+  "statement": "Per the canon, the Elohim were themselves created: they learned that other people, who have since disappeared, had made them, and they say that people have created people on other worlds 'since the beginning of time' and that 'the chain has always continued' (TBWTT-3:279, 5:58-59). That the chain has no first creator is the corpus's reading of these words, coherent with the infinite cosmos of woh-claim-0023, and Raël says the same in his own voice ('and so on to Infinity', LWTE-1:93); the corpus deploys the chain as the framework's answer to the who-designed-the-designer regress objection, converting the regress from a refutation into the canon's own cosmological structure.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -15,7 +15,7 @@
   "public_label": "framework",
   "scope": {
     "includes": [
-      "The canonical statement: the Elohim's own discovered createdness and their creation of life in turn — the chain running in both temporal directions without a first term",
+      "The canonical statement: the Elohim's own discovered createdness and their creation of life in turn — a chain that 'has always continued' (TBWTT-5:59); 'without a first term' is the corpus's reading and is marked as such",
       "The coherence link: an unbounded chain requires the unbounded cosmos woh-claim-0023 records; the two premises stand or fall together",
       "The argumentative deployment: the regress objection to design inference (the designer must have evolved or been designed) is accepted and absorbed — each designer is natural and created; no terminal designer is posited"
     ],

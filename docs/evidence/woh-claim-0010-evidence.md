@@ -1,7 +1,7 @@
 ---
 title: "Evidence map: The Flood as a contested decision"
 status: draft
-version: 0.2.0
+version: 0.3.0
 last_reviewed: 2026-11-21
 claim_id: woh-claim-0010
 ---

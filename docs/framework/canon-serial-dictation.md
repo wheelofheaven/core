@@ -1,7 +1,7 @@
 ---
 title: The canon as serial dictation
 status: accepted
-version: 0.2.0
+version: 0.3.0
 last_reviewed: 2026-12-29
 claim_id: woh-claim-0035
 ---
@@ -12,8 +12,9 @@ claim_id: woh-claim-0035
 
 Read as a textual corpus, the canon is a serial dictation: discrete
 reported sessions (six mornings, one October night, and "The Keys",
-written down after the journey of 1975), three books across six years, a consistent principal speaker, staged disclosure, later
-books retrospectively framing earlier ones — and a reporter who retained
+written down after the journey of 1975), three books (1974,
+1975 and 1979), a consistent principal speaker in the dictated parts other
+than "The Keys", staged disclosure, later books retrospectively framing earlier ones — and a reporter who retained
 editorial control of his own revelation throughout. The profile is
 characterizable by discourse analysis independently of the encounters'
 historicity.

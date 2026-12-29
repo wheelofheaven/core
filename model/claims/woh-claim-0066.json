@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0066",
   "title": "The canon's quotation layer",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "lifecycle": "accepted",
-  "statement": "The canon's Hebrew-Bible quotations are mediated through Edouard Dhorme's Pleiade translation (Gallimard, 1956/1959): the distinctive Dhorme orthography and philological choices — Iahve for the Tetragrammaton, the preserved plural Elohim, the literal operational vocabulary — are the textual layer through which The Book Which Tells the Truth cites scripture, while the narrative says only that he had a Bible with him: the Dhorme edition is named in the bibliography of the first printing (as reported by Maridor, 2009) and in later credits; the canon's biblical layer therefore descends from the French rationalist-philological tradition's most literal scholarly translation, a checkable textual fact with consequences for every quotation-level reading the corpus makes.",
+  "statement": "The canon's Hebrew-Bible quotations are mediated through Edouard Dhorme's Pleiade translation (Gallimard, 1956/1959): the distinctive Dhorme orthography and philological choices — Iahve for the Tetragrammaton, the preserved plural Elohim, the literal operational vocabulary — are the textual layer through which The Book Which Tells the Truth cites scripture, while the narrative says only that he had a Bible with him: the Dhorme edition is named in the bibliography of the first printing (as reported by Maridor, 2009) and in later credits, and an editorial note in the English edition of 2005 (p. 379, note 24) calls it the Bible 'that Rael had with him during his encounter'; the canon's biblical layer therefore descends from the French rationalist-philological tradition's most literal scholarly translation, a checkable textual fact with consequences for every quotation-level reading the corpus makes.",
   "claim_kind": "empirical_observation",
   "framework_relation": "contextual",
   "evidence_status": [
@@ -15,7 +15,7 @@
   "scope": {
     "includes": [
       "The textual identification: the canon's quotations carry Dhorme's orthography and renderings, verifiable by direct comparison (the Iahve spelling in the digitized quotations as the immediate marker)",
-      "The provenance clause at the strength it has: the narrative mentions a Bible and names no edition; the first printing's bibliography lists Dhorme's Pléiade Bible, as reported by Maridor (2009), who examined it",
+      "The provenance clause at the strength it has: the narrative mentions a Bible and names no edition; the first printing's bibliography lists Dhorme's Pléiade Bible, as reported by Maridor (2009), who examined it; an editorial note of 2005 says that Raël had this Bible with him",
       "The consequence the record exists to register: quotation-level readings in the corpus (the preserved Elohim plural above all) inherit Dhorme's philological choices, and the corpus says so rather than treating the quotations as unmediated text"
     ],
     "excludes": [
@@ -31,6 +31,12 @@
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
+    },
+    {
+      "source_id": "intelligent-design-message-from-the-designers",
+      "locator": "p. 379, note 24, an editorial note of 2005: 'the French bible by Edouard Dhorme, the one that Rael had with him during his encounter'",
+      "role": "primary_text",
+      "access": "excerpt"
     },
     {
       "source_id": "dhorme-bible",

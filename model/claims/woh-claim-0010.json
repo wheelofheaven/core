@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0010",
   "title": "The Flood as a contested decision",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "lifecycle": "accepted",
-  "statement": "The canon presents the Flood as a decision of the Elohim home world to destroy all life on Earth: in The Book Which Tells the Truth taken 'from their distant planet' because human progress had become dangerous, in the New Revelations decided by Yahweh before the Council of the Eternals on Satan's evidence of human violence. The exiled creators, Lucifer's group, acted against that decision: they had Noah build a craft that orbited through the cataclysm carrying a few humans and a living cell of each species. After the event the Council resolved never again to destroy humanity and helped re-implant the preserved life. The reset is the outcome of the decision and its circumvention, not the content of the decision. The ancient flood narratives preserve parts of this arrangement unevenly: the Sumerian Flood Story, Atrahasis and Gilgamesh XI keep an assembly decision, an oath and a god who saves the survivor around the decree, with explicit objection before the flood only in Atrahasis and the list of targeted alternatives only in Gilgamesh XI, after it; Genesis 6-9 and the Book of the Watchers put destruction and rescue under one authority.",
+  "statement": "The canon presents the Flood as a decision of the Elohim home world to destroy all life on Earth: in The Book Which Tells the Truth taken 'from their distant planet' because human progress had become dangerous, in the New Revelations, where Raël tells the story in his own words and not as dictation, decided by Yahweh before the Council of the Eternals on Satan's evidence of human violence. The exiled creators, Lucifer's group, acted against that decision: they had Noah build a craft that orbited through the cataclysm carrying a few humans and a living cell of each species. After the event the creators promised never to try to destroy humanity (TBWTT 2:66), and the Elohim, once they understood that they had themselves been created, swore never again to try to suppress it (ETTMTTP 3:219); in Raël's narration the Council takes this decision and helps re-implant the preserved life. The reset is the outcome of the decision and its circumvention, not the content of the decision. The ancient flood narratives preserve parts of this arrangement unevenly: the Sumerian Flood Story, Atrahasis and Gilgamesh XI keep an assembly decision, an oath and a god who saves the survivor around the decree, with explicit objection before the flood only in Atrahasis and the list of targeted alternatives only in Gilgamesh XI, after it; Genesis 6-9 and the Book of the Watchers put destruction and rescue under one authority.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -15,7 +15,7 @@
   "public_label": "framework",
   "scope": {
     "includes": [
-      "The canonical layer, which is framework: the home-world decision to destroy all life on Earth (TBWTT 2:55-58; LWTE 2:25-26), the exiled creators' circumvention through Noah's orbiting craft (TBWTT 2:58, 2:62; LWTE 2:27), and the post-event reversal and re-implantation (TBWTT 2:66-68; LWTE 2:28). The two canon accounts state the motive differently (the danger of human scientific progress in TBWTT 2:55-57; Satan's evidence of human violence in LWTE 2:25-26); both are registered, neither is harmonized into the other",
+      "The canonical layer, which is framework: the home-world decision to destroy all life on Earth (TBWTT 2:55-58; LWTE 2:25-26), the exiled creators' circumvention through Noah's orbiting craft (TBWTT 2:58, 2:62; LWTE 2:27), and the post-event reversal and re-implantation (TBWTT 2:66-68; LWTE 2:28). The LWTE passages are Raël's narration, cited beside the canon and not as part of it. The dictated account and the narration state the motive differently (the danger of human scientific progress in TBWTT 2:55-57; Satan's evidence of human violence in LWTE 2:25-26); both are registered, neither is harmonized into the other",
       "The textual layer, which is an inferred reading: the passage-specific distribution of assembly decision, oath, irrevocability, objection, warning and preservation across the Sumerian Flood Story, Atrahasis, Gilgamesh XI, Genesis 6-9 and the Book of the Watchers (1 Enoch 6-16), as tabulated in docs/research/flood-concordance/procedural-comparison.md, with the lion/wolf/famine/Erra alternatives cited to Gilgamesh XI"
     ],
     "excludes": [
@@ -39,9 +39,16 @@
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
     },
     {
-      "source_id": "lets-welcome-the-extraterrestrials",
-      "locator": "LWTE-2:25-28 ('New Revelations', Raël's narration of the 1975 account): Satan's evidence of human violence brought before the Council of the Eternals; Yahweh decides total destruction; Lucifer's group helps Noah build the orbiting craft with 'a few men and women and the genetic codes of some animal species'; the Council's post-event decision never again to destroy humanity and the re-implantation",
+      "source_id": "extraterrestrials-took-me-to-their-planet",
+      "locator": "ETTMTTP-3:219 ('The Keys': they destroyed almost all of humanity; when they understood that they had been created too, they 'swore never again to try to suppress us')",
       "role": "canonical_basis",
+      "access": "project_digitization",
+      "note": "../../source-notes/extraterrestrials-took-me-to-their-planet.md"
+    },
+    {
+      "source_id": "lets-welcome-the-extraterrestrials",
+      "locator": "LWTE-2:25-28 ('New Revelations', Raël's narration of the 1975 account, not dictated): Satan's evidence of human violence brought before the Council of the Eternals; Yahweh decides total destruction; Lucifer's group helps Noah build the orbiting craft with 'a few men and women and the genetic codes of some animal species'; the Council's post-event decision never again to destroy humanity and the re-implantation",
+      "role": "primary_text",
       "access": "project_digitization",
       "note": "../../source-notes/lets-welcome-the-extraterrestrials.md"
     },
@@ -120,5 +127,5 @@
     "wheelofheaven/data-content:wiki/atrahasis.md",
     "wheelofheaven/data-content:wiki/sumerian-flood-story.md"
   ],
-  "last_reviewed": "2026-11-21"
+  "last_reviewed": "2026-12-29"
 }

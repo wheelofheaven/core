@@ -1,7 +1,7 @@
 ---
 title: The canon's named messengers and their expected return
 status: accepted
-version: 0.1.0
+version: 0.2.0
 last_reviewed: 2026-11-08
 claim_id: woh-claim-0077
 ---
@@ -10,8 +10,8 @@ claim_id: woh-claim-0077
 
 ## Exact proposition
 
-The canon names specific figures as messengers of the Elohim, at two
-voice layers.
+The three books name specific figures as messengers of the Elohim, in two
+voices, of which only the first is canon.
 
 - **Dictated message.** At a meal of "the forty or so" on the planet of
   the Eternals, Yahweh presents:
@@ -43,7 +43,7 @@ ordinal. The table lists only those the text places there.
 
 ## The founder-directed identification
 
-By founder direction (2026-11-08; ADR to follow), the corpus identifies
+By founder direction (ADR 0013), the corpus identifies
 the canon's "Buddha" with Siddhārtha Gautama (Śākyamuni). The canon's own
 phrase does not fix the referent: "Buddha" is a title, and the canon says
 only "the one whom, on Earth, one remembers under the name of Buddha".

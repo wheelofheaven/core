@@ -1,7 +1,7 @@
 ---
 title: "Evidence map: The Sodom strike"
 status: draft
-version: 0.2.0
+version: 0.3.0
 last_reviewed: 2026-12-29
 claim_id: woh-claim-0062
 ---

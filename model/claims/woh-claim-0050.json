@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0050",
   "title": "The Number of Man as generation count",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "lifecycle": "accepted",
   "statement": "Per the canon's third book, the number 666 of Revelation 13:18 is read not as a coded name but as a count: the number of human generations from the creation of the first finalized humans in the laboratories to the 1945 nuclear threshold — tying the Apocalypse's most notorious cipher to the era-opening of woh-claim-0031; the reading is canon-explicit, and its arithmetic dependence on the corpus's chronology is declared: at the third book's 20 years to a generation the count reaches back 13,320 years from 1945, to about 11,375 BCE, at the threshold of the Age of Leo.",
   "claim_kind": "interpretation",
@@ -30,7 +30,7 @@
   "source_references": [
     {
       "source_id": "lets-welcome-the-extraterrestrials",
-      "locator": "LWTE-2:208-209 (666 generations of 20 years; the first humans created some 13,000 years ago)",
+      "locator": "LWTE-2:208-209, in Yahweh's message (LWTE-2:95-235) (666 generations of 20 years; the first humans created some 13,000 years ago)",
       "role": "canonical_basis",
       "access": "project_digitization"
     },

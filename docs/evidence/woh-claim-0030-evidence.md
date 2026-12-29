@@ -1,7 +1,7 @@
 ---
 title: "Evidence map: The created creators"
 status: draft
-version: 0.1.1
+version: 0.2.0
 last_reviewed: 2026-12-29
 claim_id: woh-claim-0030
 ---
@@ -15,7 +15,8 @@ and `contested`.
 
 | Element | Locator | Grade |
 | --- | --- | --- |
-| The Elohim's discovered createdness; the chain without first term; humanity's place as next link | TBWTT-3:279, 3:302, 5:58–59, 7:25; ETTMTTP-2:34, 3:23, 3:102, 3:219 | Canon-explicit; "and so on to infinity" is Raël's own (LWTE-1:93) |
+| The Elohim's discovered createdness; a chain that "has always continued"; humanity's place as next link | TBWTT-3:279, 3:302, 5:58–59, 7:25; ETTMTTP-2:34, 3:23, 3:102, 3:219 | Canon-explicit |
+| No first creator | Read from TBWTT-3:279, 5:59 and ETTMTTP-2:34; LWTE-1:93 ("and so on to Infinity") | The corpus's reading; the last is Raël's own, not canon |
 
 ## The deployment layer
 

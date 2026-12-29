@@ -1,7 +1,7 @@
 ---
 title: The Sodom strike
 status: accepted
-version: 0.2.0
+version: 0.3.0
 last_reviewed: 2026-12-29
 claim_id: woh-claim-0062
 ---
@@ -10,8 +10,8 @@ claim_id: woh-claim-0062
 
 ## Exact proposition
 
-Genesis 18-19 read as a late-Taurus targeted strike by the home-world
-Council against an organized human vengeance movement — the post-Babel
+Genesis 18-19 read as a late-Taurus targeted strike by the creators
+against an organized human vengeance movement — the post-Babel
 dispersed elite's descendants, regathered at the Cities of the Plain
 and preparing an expedition against the creators. Two scouts verify
 the threat, Abraham negotiates the threshold, Lot's family is

@@ -1,7 +1,7 @@
 ---
 title: "Evidence map: The canon's named messengers"
 status: draft
-version: 0.1.0
+version: 0.2.0
 last_reviewed: 2026-11-08
 claim_id: woh-claim-0077
 ---
@@ -18,8 +18,8 @@ Serves [`woh-claim-0077`](../framework/named-messengers-return.md).
 | The meal of "la quarantaine"; Jesus recreated from a preserved cell | `ETTMTTP-2:62`, `ETTMTTP-2:64` | Dictated message | Explicit |
 | Placements: Moses (right), Elijah (left), Buddha (left of Jesus), Mohammed ("un peu plus loin") | `ETTMTTP-2:64` | Dictated message | Explicit |
 | Moses, Ezekiel, Elijah, Jesus, Mohammed, Buddha before "le dernier de la lignée des prophètes" | `ETTMTTP-3:257` | Dictated message | Explicit |
-| Jesus, Moses, Buddha, Mohammed, **Joseph Smith** recognized as envoys; their return awaited | `LWTE-3:27` | Raël's commentary (signed essay) | Explicit |
-| Moses, Jesus, Buddha, Mohammed as the ancient messengers welcomed at the embassy | `LWTE-1:87`, `LWTE-3:82` | Raël's commentary | Explicit |
+| Jesus, Moses, Buddha, Mohammed, **Joseph Smith** recognized as envoys; their return awaited | `LWTE-3:27` | Raël's commentary (signed essay), not canon | Explicit |
+| Moses, Jesus, Buddha, Mohammed as the ancient messengers welcomed at the embassy | `LWTE-1:87`, `LWTE-3:82` | Raël's commentary, not canon | Explicit |
 | The prophets "qui vivent sur la planète des Éternels" | `LWTE-1:75` | Reader's question; Raël's answer does not dispute the premise | Presupposed |
 
 Negative findings from a grep of all three canon books:
@@ -31,7 +31,7 @@ Negative findings from a grep of all three canon books:
 
 | Element | Basis | Status |
 | --- | --- | --- |
-| Canon's "Buddha" = Siddhārtha Gautama (Śākyamuni) | Founder direction, 2026-11-08 (ADR to follow); referent described in buswell-lopez-princeton-buddhism (metadata only) | Corpus identification, not canon |
+| Canon's "Buddha" = Siddhārtha Gautama (Śākyamuni) | Founder direction, 2026-11-08 (ADR 0013); referent described in buswell-lopez-princeton-buddhism (metadata only) | Corpus identification, not canon |
 
 ## Critical layer
 

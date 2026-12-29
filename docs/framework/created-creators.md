@@ -1,7 +1,7 @@
 ---
 title: The created creators
 status: accepted
-version: 0.1.1
+version: 0.2.0
 last_reviewed: 2026-12-29
 claim_id: woh-claim-0030
 ---
@@ -10,10 +10,13 @@ claim_id: woh-claim-0030
 
 ## Exact proposition
 
-Per the canon, the Elohim were themselves created — their civilization
-discovered its own designed origin, as its creators had discovered
-theirs — an unbounded chain of creation with no first term, coherent
-with the infinite cosmos of `woh-claim-0023`. The corpus deploys the
+Per the canon, the Elohim were themselves created: they learned that other
+people, who have since disappeared, had made them. They say that people have
+created people on other worlds "since the beginning of time", and that "the
+chain has always continued" (`TBWTT-3:279`, `5:58–59`). That the chain has no
+first creator is the corpus's reading of these words, coherent with the
+infinite cosmos of `woh-claim-0023`; Raël says the same in his own voice ("and
+so on to Infinity", `LWTE-1:93`), which is not canon. The corpus deploys the
 chain as the framework's answer to the who-designed-the-designer
 regress: the objection is accepted and absorbed rather than rebutted.
 

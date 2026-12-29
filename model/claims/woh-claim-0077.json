@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0077",
   "title": "The canon's named messengers and their expected return",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The canon names specific figures as messengers of the Elohim, at two voice layers. In the dictated second message, Yahweh presents, among the forty or so representatives at a meal on the planet of the Eternals, Jesus (recreated from a preserved cell), Moses, Elijah, 'the one whom, on Earth, one remembers under the name of Buddha', and Mohammed (ETTMTTP-2:62–64), and names Moses, Ezekiel, Elijah, Jesus, Mohammed, and Buddha as predecessors of 'the last of the line of the prophets' (ETTMTTP-3:257). In his own commentary voice in the third book, Raël names Jesus, Moses, Buddha, Mohammed, and Joseph Smith among the envoys of the creators whose return with the Elohim Raëlians await (LWTE-3:27), and names Moses, Jesus, Buddha, and Mohammed as the ancient messengers to be welcomed at the embassy (LWTE-1:87, LWTE-3:82; presupposed by the reader's question at LWTE-1:75). By founder direction (2026-11-08; ADR to follow), the corpus identifies the canon's 'Buddha' with Siddhārtha Gautama (Śākyamuni); that identification is the corpus's, not the canon's.",
+  "statement": "The three books name specific figures as messengers of the Elohim, in two voices, of which only the first is canon. In the dictated second message, Yahweh presents, among the forty or so representatives at a meal on the planet of the Eternals, Jesus (recreated from a preserved cell), Moses, Elijah, 'the one whom, on Earth, one remembers under the name of Buddha', and Mohammed (ETTMTTP-2:62–64), and names Moses, Ezekiel, Elijah, Jesus, Mohammed, and Buddha as predecessors of 'the last of the line of the prophets' (ETTMTTP-3:257). In his own commentary voice in the third book, Raël names Jesus, Moses, Buddha, Mohammed, and Joseph Smith among the envoys of the creators whose return with the Elohim Raëlians await (LWTE-3:27), and names Moses, Jesus, Buddha, and Mohammed as the ancient messengers to be welcomed at the embassy (LWTE-1:87, LWTE-3:82; presupposed by the reader's question at LWTE-1:75). By founder direction (ADR 0013), the corpus identifies the canon's 'Buddha' with Siddhārtha Gautama (Śākyamuni); that identification is the corpus's, not the canon's.",
   "claim_kind": "source_report",
   "framework_relation": "contextual",
   "evidence_status": [
@@ -14,10 +14,10 @@
   "public_label": "direct",
   "scope": {
     "includes": [
-      "The named lists exactly as the canon states them, each carried with its voice layer: dictated message (ETTMTTP-2:62–64, 3:257) versus Raël's commentary voice (LWTE-1:87, 3:27, 3:82), the latter labelled as such in every use",
+      "The named lists exactly as the books state them, each carried with its voice layer: dictated message (ETTMTTP-2:62–64, 3:257) versus Raël's commentary voice (LWTE-1:87, 3:27, 3:82), the latter labelled as such in every use",
       "The table placements exactly as stated at ETTMTTP-2:62–64 (Moses at Jesus's right, Elijah at his left, Buddha at Jesus's left, Mohammed 'a little further')",
       "The return clause: the named messengers expected to accompany the Elohim to the embassy, pointing to woh-claim-0015 (the conditional return) and woh-claim-0016 (the embassy) without restating them",
-      "The founder-directed identification of the canon's 'Buddha' with Siddhārtha Gautama (Śākyamuni), recorded as a corpus identification by founder direction (2026-11-08; ADR to follow) and never presented as canon content",
+      "The founder-directed identification of the canon's 'Buddha' with Siddhārtha Gautama (Śākyamuni), recorded as a corpus identification by founder direction (ADR 0013) and never presented as canon content",
       "Joseph Smith's status as the source states it: named by Raël among the envoys (LWTE-3:27), in no dictated message"
     ],
     "excludes": [
@@ -40,8 +40,8 @@
     },
     {
       "source_id": "lets-welcome-the-extraterrestrials",
-      "locator": "Raël's commentary voice: LWTE-1:75 (reader's question presupposing the prophets on the planet of the Eternals), LWTE-1:87, LWTE-3:27 (Joseph Smith named among the envoys), LWTE-3:82",
-      "role": "canonical_basis",
+      "locator": "Raël's commentary, not canon (ADR 0018): LWTE-1:75 (reader's question presupposing the prophets on the planet of the Eternals), LWTE-1:87, LWTE-3:27 (Joseph Smith named among the envoys), LWTE-3:82",
+      "role": "primary_text",
       "access": "project_digitization",
       "note": "../../source-notes/lets-welcome-the-extraterrestrials.md"
     },
@@ -90,5 +90,5 @@
     "wheelofheaven/data-content:wiki/muhammad.md",
     "wheelofheaven/data-content:wiki/list-of-prophets-and-religions.md"
   ],
-  "last_reviewed": "2026-11-08"
+  "last_reviewed": "2026-12-29"
 }
