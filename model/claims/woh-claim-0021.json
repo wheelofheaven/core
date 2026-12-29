@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0021",
   "title": "The Kabbalah ranking and its Shi'ur Qomah anchor",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The canon names the Kabbalah 'the book closest to the truth' and cites two stature figures — the creator's height of 236,000 parasangs and heels of 30 million — and both figures are genuinely attested in the Shi'ur Qomah tradition transmitted within the Hekhalot literature; the corpus reads the correspondence as the canon engaging a real and identifiable textual tradition, with the article's light-second gloss recorded as its interpretive development.",
+  "statement": "The canon names the Kabbalah 'the book closest to the truth' and cites two stature figures — the creator's height of 236,000 parasangs and heels of 30 million — and both figures are genuinely attested in the Shi'ur Qomah tradition transmitted within the Hekhalot literature; the corpus reads the correspondence as the canon engaging a real and identifiable textual tradition, with the light-second reading of the parasang given in the first book itself (TBWTT-5:52).",
   "claim_kind": "interpretation",
   "framework_relation": "comparative",
   "evidence_status": [
@@ -18,7 +18,7 @@
       "The canonical statement, which is explicit: the closest-to-truth ranking and the two figures (TBWTT-5:51-54)",
       "The attestation finding, which is verifiable: both figures exist in the Shi'ur Qomah tradition (the Measure of the Stature), older than the Kabbalah proper and transmitted in the Hekhalot corpus and Sefer Raziel",
       "The identification of the canon's referent: 'the Kabbalah' as the canon uses it most plausibly designates this tradition-stream, since the cited figures live there",
-      "The corpus development, labelled: the light-second reading of the parasang figures, at the article's inferred strength"
+      "The light-second reading of the parasang figures, which is the first book's own (TBWTT-5:52), and the article's working-out of it, at the article's inferred strength"
     ],
     "excludes": [
       "Any claim that the Shi'ur Qomah's own tradition intends physical measurement; its reception history (including Maimonidean rejection) is preserved, not overridden",
@@ -30,7 +30,7 @@
   "source_references": [
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "TBWTT-5:51-54 (the Kabbalah, the two parasang figures, the light-second gloss context; the closest-to-truth clause)",
+      "locator": "TBWTT-5:51-54 (the Kabbalah, the two parasang figures, the parasang given as the distance light travels in one second, 5:52; the closest-to-truth clause)",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
@@ -84,5 +84,5 @@
     "wheelofheaven/data-content:wiki/shiur-qomah.md",
     "wheelofheaven/data-content:wiki/hekhalot-literature.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

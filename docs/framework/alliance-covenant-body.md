@@ -1,8 +1,8 @@
 ---
 title: The Alliance as covenant-born body
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0045
 ---
 
@@ -12,8 +12,8 @@ claim_id: woh-claim-0045
 
 The Alliance is the corpus's name for the formal relationship between
 the Elohim and the Eden-lineage humans: constituted at the post-Flood
-Noahic covenant (the biblical covenant read as treaty memory),
-persisting through the conflict's settlement — which pardoned the exiles
+Noahic covenant (the biblical covenant read as treaty memory), renewed
+with Abraham and at Sinai on the corpus's reading, persisting through the conflict's settlement — which pardoned the exiles
 without unmaking the human covenant — and standing behind the later
 engagement institutions.
 

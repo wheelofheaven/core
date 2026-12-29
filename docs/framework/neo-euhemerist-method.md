@@ -1,8 +1,8 @@
 ---
 title: The neo-euhemerist method
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0064
 ---
 
@@ -14,7 +14,7 @@ The corpus's working method: myth's divine beings as garbled memory
 of real historical figures, extending Euhemerus's gods-as-kings by
 substituting a technologically advanced civilization for the kings —
 operationalized by Sendy's five reader-conditions (what the reader
-must have) and Biglino's three-step procedure (what the reader must
+must have) and Biglino's procedure in three steps (what the reader must
 do), and extended beyond both by the precessional architecture and
 the ongoing-alliance frame. The Elohim-civilization hypothesis
 (`woh-claim-0001`) is the method's output, not its premise.
@@ -27,7 +27,10 @@ Sendy's hologram passage supplies the equipment — the text,
 astronautics, the sciences, refusal of explanation by the
 inexplicable, an intelligible universe — with the fourth condition as
 the method's philosophical spine. Biglino supplies the procedure:
-original language, tradition set aside, the literal reading. The
+original language, tradition set aside, the literal reading. The three
+steps are the corpus's summary of his own rule, *fare finta che…*. The word
+"neo-euhemerism" is older than its present sense: Goblet d'Alviella has it
+in 1888, and Jean-Bruno Renard applied it to visitors from space in 1980. The
 record claims no academic standing for any of it: mainstream
 scholarship engages the position as the paleocontact hypothesis and
 rejects it (Feder registered as the standard assessment), and the

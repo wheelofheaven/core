@@ -1,8 +1,8 @@
 ---
 title: The Doubled Signature
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0044
 ---
 
@@ -12,9 +12,11 @@ claim_id: woh-claim-0044
 
 Each precessional age encodes its astronomical signature doubly — in the
 age's own zodiacal emblem and a paired counter-form — so iconographic
-age-attribution can be cross-checked rather than free-associated. An
-extension of Hamlet's Mill, long reserved by `woh-claim-0014` and minted
-here from its own entry.
+age-attribution can be cross-checked rather than free-associated. It
+builds on the pairing of opposite signs in Max Heindel (1918) and Jean
+Sendy (1970, *la règle des signes opposés*). *Hamlet's Mill* supplies the
+wider thesis that myth encodes the sky (`woh-claim-0014`); it states no
+rule of pairs.
 
 An `interpretation`, `comparative`, `speculative`.
 

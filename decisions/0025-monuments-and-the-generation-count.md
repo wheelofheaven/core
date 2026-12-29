@@ -1,6 +1,6 @@
 ---
 title: "ADR 0025: Monuments may be read as signs of their age; the generation count may be worked out"
-status: proposed
+status: accepted
 date: 2026-12-29
 decision_makers:
   - project founder

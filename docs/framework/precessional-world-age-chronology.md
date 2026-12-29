@@ -1,8 +1,8 @@
 ---
 title: Precessional world-age chronology
 status: accepted
-version: 0.2.0
-last_reviewed: 2026-12-23
+version: 0.2.1
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0003
 ---
 
@@ -15,7 +15,8 @@ ages of 2,160 years each — an idealization of the astronomical precession
 cycle. The Age of Aquarius spans 1946–4106 CE, opening in the year the canon
 counts as the first of the new era; the cycle opens with the Age of Capricorn
 about 21,810 BCE. The earlier boundaries keep their rounded values, so the Age
-of Pisces (210 BCE–1946 CE) lasts 2,156 years.
+of Pisces (210 BCE–1946 CE) lasts about 2,155 years; there is no year
+zero.
 
 This proposition is recorded as a `model`, has framework relation
 `foundational`, and retains the reader-facing label `framework`. It is the

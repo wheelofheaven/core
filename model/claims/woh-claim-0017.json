@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0017",
   "title": "Babel as the pardon expedition and its dispersal",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The Tower of Babel episode (Genesis 11:1-9) is read, per the canon, as a post-flood recovery project: the Eden-lineage survivors, working with the exiled creator faction, rebuilt a technological civilization and constructed a craft to carry a human delegation toward the creators' home world — on the corpus's reading, to seek the Council's pardon rather than to defy it — and the Council's intervention dispersed the project, preserved in the narrative as the confusion of tongues and the scattering.",
+  "statement": "The Tower of Babel episode (Genesis 11:1-9) is read, per the canon, as a post-flood recovery project: the Eden-lineage survivors, working with the exiled creator faction, rebuilt a technological civilization and constructed a craft to carry a human delegation toward the creators' home world, to obtain its forgiveness; the intervention of the people of that planet dispersed the project, preserved in the narrative as the confusion of tongues and the scattering.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -15,8 +15,8 @@
   "public_label": "framework",
   "scope": {
     "includes": [
-      "The event reading, which is canon-explicit: the tower as a craft built by the post-flood survivors with the exiled faction; the Council intervention; the dispersal — an episode within the conflict recorded as woh-claim-0008",
-      "The motive reading, which is inferred and labelled as such inside this record: the expedition as peace-seeking (a pardon delegation) rather than defiance — the corpus's reading of the episode's purpose, going beyond the compressed Genesis narrative",
+      "The event reading, which is canon-explicit: the tower as a craft built by the post-flood survivors with the exiled faction; the intervention of the people of the planet; the dispersal — an episode within the conflict recorded as woh-claim-0008",
+      "The motive, which the canon states: the creators in exile wanted men to go to the home planet 'in order to obtain their forgiveness' (TBWTT-2:72). Genesis does not state it, and no council is named in the passage (TBWTT-2:74-76)",
       "The memory mapping: 'one language' and its confusion read as the project's unity and its administrative dispersal, at the level of transformed memory, consistent with the discipline of woh-claim-0004"
     ],
     "excludes": [
@@ -29,7 +29,7 @@
   "source_references": [
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "Chapters 2-3 (Babel: the post-flood project, the craft, the intervention)",
+      "locator": "TBWTT-2:72-76 (the project, the rocket, the motive, the intervention and the dispersal)",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
@@ -84,5 +84,5 @@
     "wheelofheaven/data-content:wiki/hebrews.md",
     "wheelofheaven/data-content:wiki/tower-of-babel.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0019",
   "title": "The antediluvian civilization",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The span between the creation and the Flood — the Age of Leo through the Age of Cancer on the corpus's compressed chronology, c. 11,375-6,690 BCE — held a developing human civilization in contact with the exiled creator faction, whose technological development and hybrid lineages are what the Flood decision of woh-claim-0010 was taken against; the biblical genealogies and parallel traditions preserve this span as the antediluvian age.",
+  "statement": "The span between the creation and the Flood — the Age of Leo through the Age of Cancer on the corpus's compressed chronology, from the threshold of the Age of Leo (about 11,375 BCE by the count in the third book; the age opens in 11,010 BCE) to 6,690 BCE — held a developing human civilization in contact with the exiled creator faction, whose technological development and hybrid lineages are what the Flood decision of woh-claim-0010 was taken against; the biblical genealogies and parallel traditions preserve this span as the antediluvian age.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -17,13 +17,15 @@
     "includes": [
       "The span and its dating against the precessional chronology (woh-claim-0003), on the corpus's compressed timeline",
       "The canonical content: a human population in contact with the exiled faction, the unions and their offspring (woh-claim-0012), and the development the Council judged dangerous",
-      "The memory layer: the Genesis 5 genealogies, the long lifespans read as the canon reads them, and the parallel antediluvian traditions (the Sumerian king list's antediluvian section above all) as transformed memory of the span"
+      "The memory layer: the Genesis 5 genealogies, the long lifespans read as the canon reads them, and the parallel antediluvian traditions (the Sumerian king list's antediluvian section above all) as transformed memory of the span",
+      "The corpus's use of 'Adamites' for the people of Eden, one of the seven human races the creators made, and for their descendants; the word has a racist use (Christian Identity and its forerunners), and pages that use it say so and keep the two apart"
     ],
     "excludes": [
       "Archaeological claims about lost antediluvian material culture; the corpus asserts memory in texts, not strata",
       "The literal arithmetic of the genealogies as chronology; the corpus's dating comes from woh-claim-0003, not from summing lifespans",
       "One-to-one identification of named patriarchs with named traditions' antediluvian kings",
-      "The Flood decision itself, carried by woh-claim-0010"
+      "The Flood decision itself, carried by woh-claim-0010",
+      "Any ranking of peoples by descent from the Adamites, and any identification of a living people with them"
     ]
   },
   "source_references": [
@@ -80,5 +82,5 @@
     "wheelofheaven/data-content:wiki/adamite-struggle.md",
     "wheelofheaven/data-content:wiki/pangaea.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

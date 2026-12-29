@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0064",
   "title": "The neo-euhemerist method",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
   "statement": "The corpus's working method is the neo-euhemerist reading: the gods and divine beings of myth as garbled memory of real historical figures, extending Euhemerus's gods-as-kings by identifying those figures as a technologically advanced civilization whose capabilities looked supernatural to the recorders — operationalized in the corpus by Sendy's five reader-conditions (what the reader must have: the text, astronautics, the sciences, refusal of the supernatural, an intelligible universe) and Biglino's three-step procedure (what the reader must do: the original language, tradition set aside, the literal reading), and extended beyond both by the precessional architecture and the ongoing-alliance frame; the Elohim-civilization hypothesis is this method's output, not its premise.",
   "claim_kind": "interpretation",
@@ -15,6 +15,7 @@
   "public_label": "framework",
   "scope": {
     "includes": [
+      "The word's history: 'neo-euhemerism' is older than its present sense. Eugène Goblet d'Alviella used it in 1888 of theories that derive the gods from the dead, and Jean-Bruno Renard applied it in 1980 to gods as visitors from other planets",
       "The method-identity claim: the corpus stands, self-aware, in the euhemerist lineage — the substitution that defines the neo- extension (advanced visitors for exceptional kings) named as a substitution",
       "The operative pairing as the corpus's contemporary hermeneutic: Sendy supplies the reader's equipment, Biglino the procedure — with Sendy's fourth condition (refusal of explanation by the inexplicable) as the method's philosophical spine",
       "The corpus's two declared extensions beyond the inherited method: the precessional architecture and the alliance read as ongoing rather than remembered",
@@ -36,7 +37,7 @@
     },
     {
       "source_id": "biglino-il-libro",
-      "locator": "The three-step operative procedure (original text, tradition set aside, literal reading) as the corpus registers it",
+      "locator": "The three steps (original text, tradition set aside, literal reading) are the corpus's own summary of Biglino's rule, 'fare finta che' ('pretending that' the text means what it says)",
       "role": "comparative",
       "access": "metadata_only"
     },
@@ -71,5 +72,5 @@
     "wheelofheaven/data-content:wiki/jean-sendy.md",
     "wheelofheaven/data-content:wiki/mauro-biglino.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

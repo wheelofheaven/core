@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The Year One unsealing reading"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0026
 ---
 
@@ -21,8 +21,8 @@ and `contested`.
 
 | Fact | Locator |
 | --- | --- |
-| The canon's era opens at the 1945/1946 threshold ('1946, year 1 of the new era') | TBWTT-1:47; TBWTT-5:1 |
-| The discovery falls in the era's first year | Arithmetic on the rows above |
+| The canon's year one is the calendar year 1946 ('1946, year 1 of the new era') | ETTMTTP-3:172; TBWTT-1:47; TBWTT-5:1 |
+| The discovery (November 1946 to February 1947) falls as the era's first year ended | Arithmetic on the rows above |
 
 ## The interpretive step (everything distinctive, one step)
 

@@ -1,8 +1,8 @@
 ---
 title: Cosmic competition among created humanities
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0047
 ---
 
@@ -19,10 +19,12 @@ An `interpretation`, `derived`, `framework`.
 
 ## The articulation disclosure
 
-The plurality and the evaluation are canon-stated; "competition" is the
-corpus's frame, and the record separates the two — no contest between
-humanities is narrated anywhere in the canon, and the frame-overreach
-objection (importing game-dynamics into an evaluation) is carried. No
+The plurality, the evaluation and the competition are all canon-stated:
+`TBWTT-3:113` has "several competing humanities", `4:55` planets "put in
+competition", and `4:88` the inheritance for the one that progresses most.
+Version 0.1.0 called the competition the corpus's own frame, which was
+wrong. The message of March 14, 1978 speaks of contact with another
+created people and mentions no contest. No
 populations, locations, rankings, or Fermi apologetics.
 
 ## Evidence status

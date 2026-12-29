@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0055",
   "title": "The post-scarcity lineage convergence",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
   "statement": "The corpus reads a century and a half of terrestrial post-scarcity thought — land-rent reformers, utopian novelists, automation economists, post-work philosophers, and their contemporary heirs — as a single intellectual family whose direction of travel converges with the canon's economic proposals (woh-claim-0033, woh-claim-0049); the convergence is registered as reception context at inferred grade, with no causation in either direction and no enrollment of the family's members.",
   "claim_kind": "interpretation",
@@ -17,7 +17,7 @@
     "includes": [
       "The family reading: the lineage traced as one file at the Explainer's strength, from the land line through automation economics to the contemporary post-work heirs",
       "The convergence registration: the family's direction and the canon's proposals aligned as convergence, in the same discipline as woh-claim-0042 — availability of the idea in terrestrial thought, never validation of the proposals",
-      "The movement's own systematizations (the cyberparadism stream) as the corpus-adjacent end of the family, kept distinct from the canon's statements per woh-claim-0033's vocabulary rule"
+      "The two late ends of the family, kept distinct from the canon's statements per woh-claim-0033's vocabulary rule: paradism, the Raëlian Movement's systematization, and cyberparadism, a term of the author of Wheel of Heaven"
     ],
     "excludes": [
       "Causation in either direction (the canon did not source the family; the family does not confirm the canon)",
@@ -41,7 +41,7 @@
     },
     {
       "source_id": "cyberparadism-manifesto",
-      "locator": "The movement-adjacent systematization, kept distinct from the canon per woh-claim-0033",
+      "locator": "Cyberparadism, a term of the author of Wheel of Heaven and not of the Raëlian Movement, kept distinct from the canon per woh-claim-0033",
       "role": "comparative",
       "access": "metadata_only"
     }
@@ -67,7 +67,8 @@
   ],
   "controlling_document": "../../docs/framework/post-scarcity-lineage.md",
   "public_derivatives": [
-    "wheelofheaven/data-content:articles/the-jubilee-and-the-machine.md"
+    "wheelofheaven/data-content:articles/the-jubilee-and-the-machine.md",
+    "wheelofheaven/data-content:wiki/paradism.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

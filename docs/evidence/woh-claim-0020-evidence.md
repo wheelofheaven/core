@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The contact reports as provenance"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0020
 ---
 
@@ -18,6 +18,7 @@ one thing it polices is the report→event transition.
 | --- | --- | --- |
 | The December 13, 1973 report (Puy-de-Lassolas; the six-day teaching frame) | TBWTT ch. 1; the publication itself | Documented |
 | The October 7, 1975 report and second message | ETTMTTP; the publication itself | Documented |
+| Two later messages, dated March 14, 1978 and December 13, 1997 | Printed in the edition of 2005, pp. 357–360 | Documented as printed |
 | The founding of the movement around the reports | aliens-adored (metadata_only); rael-dot-org (full_text) | Documented reception |
 
 ## The policed transition

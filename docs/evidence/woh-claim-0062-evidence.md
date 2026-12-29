@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The Sodom strike"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0062
 ---
 
@@ -20,14 +20,13 @@ extraction warning (2:85), the sulphur-and-fire strike (2:86). The
 Genesis frame at GEN-WOH 18-19: the Mamre threshold negotiation, the
 two visitors, the destruction and Lot's flight.
 
-## The trace layer (consonance only)
+## No trace in the landscape
 
-The reading takes the Dead Sea basin as the strike's claimed trace.
-Carried at consonance grade only: the mainstream account — tectonic
-origin on the Dead Sea Transform, evaporative hypersalinity — is
-registered in full, with Montgomery (metadata_only) as the standing
-geological control on reading landscape features as catastrophe
-signatures. No site archaeology (Tall el-Hammam and kin) and no
+Version 0.1.0 took the Dead Sea basin as the strike's claimed trace. That
+is withdrawn: the basin is tectonic, on the Dead Sea Transform, its salt is
+evaporative, and it is far older than the event. Montgomery
+(metadata_only) stays as the geological control on reading landscape
+features as catastrophe signatures. No site archaeology (Tall el-Hammam and kin) and no
 airburst thesis is enlisted.
 
 ## Controls
@@ -36,6 +35,5 @@ Critical: the etiological-tale reading (judgment tradition attached
 to an uncanny landscape, needing no event); catastrophe-without-agency
 (even historical destruction readings supply no strike). Deps
 `woh-claim-0017` (the rebels are the post-Babel dispersal's
-descendants), `woh-claim-0022` (the Serpent-symbolism reversal the
-episode feeds). The consonance-to-support slide is a named revision
-trigger.
+descendants), `woh-claim-0022` (the exiled faction). Citing the Dead
+Sea as a trace is a named revision trigger.

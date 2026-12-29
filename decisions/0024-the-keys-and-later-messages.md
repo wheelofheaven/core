@@ -1,6 +1,6 @@
 ---
 title: "ADR 0024: The Keys and the messages of 1978 and 1997 are Messages"
-status: proposed
+status: accepted
 date: 2026-12-29
 decision_makers:
   - project founder
@@ -52,16 +52,23 @@ of Rael"; the texts of 1978 and 1997 "as messages of the Elohim are part of
 the broader 'Messages', and are included in the canonical one book work, but
 are not part of a 'book' in the conventional/previous sense".
 
-1. `ETTMTTP-3` is dictated Message and may be cited as canonical basis. The
-   locator names its manner: dictated through Raël.
+1. `ETTMTTP-3:1–263` is dictated Message and may be cited as canonical
+   basis. The locator names its manner: dictated through Raël. Its last three
+   paragraphs, `3:264–266`, are Raël's own words and not canon: a postal
+   address, "write to me", and the dates of the yearly gatherings.
 2. The messages of March 14, 1978 and December 13, 1997 are Messages. They
    are cited by date and page of the 2005 edition and are not counted among
    the three books.
 3. Unchanged: Raël's narration, his answers and essays (`LWTE-1`, `LWTE-3`)
    and the signed contributions (`LWTE-4`) are not canon.
 
-A public page may still say neutrally that Raël presents the chapter as
-dictated.
+4. The hard sentences of "The Keys" are never presented as advice for
+   today. Wherever a page quotes one, Wheel of Heaven's own view stands
+   beside it.
+
+Points 1 (the last three paragraphs) and 4 were added after an independent
+review and accepted by the founder on the same day. A public page may still
+say neutrally that Raël presents the chapter as dictated.
 
 ## Consequences
 
@@ -70,7 +77,7 @@ dictated.
 - `woh-claim-0077` and `woh-claim-0078`, which cite `ETTMTTP-3:226–229` and
   `3:257` as dictated, stand as written.
 - `woh-claim-0033` and `woh-claim-0041` have a dictated basis in
-  `ETTMTTP-3` (their locators still need correcting).
+  `ETTMTTP-3` (locators corrected under [ADR 0026](0026-claim-record-corrections-2026-12.md)).
 
 ### Costs and risks
 

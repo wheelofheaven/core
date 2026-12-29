@@ -1,8 +1,8 @@
 ---
 title: The canon's biochemical layer
 status: accepted
-version: 0.1.1
-last_reviewed: 2026-11-08
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0074
 ---
 
@@ -19,6 +19,8 @@ environments. It nowhere describes non-standard biochemistry, alternative
 genetic chemistries, or the molecular makeup of the Elohim or of
 other-world life. Raël's 1979 commentary glosses all terrestrial life as
 built on one shared molecular "alphabet".
+
+The commentary is Raël's own and not canon (ADR 0018).
 
 This record asserts what the sources report and omit, not that the
 reported events occurred. It is a `source_report` with framework relation

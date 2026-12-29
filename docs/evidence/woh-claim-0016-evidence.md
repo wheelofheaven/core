@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The Embassy as the Third Temple"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-15
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0016
 ---
 
@@ -15,10 +15,10 @@ and `contested`.
 
 | Element | Locator | Note |
 | --- | --- | --- |
-| The directive: reception structure on extraterritorial ground; the inaugural meetings | TBWTT, 'The New Commandments — Your Mission' | Canon-explicit |
-| The specification history: 1973 contact, later elaborations | TBWTT; ETTMTTP | The staged history is itself part of the record |
-| The Israel-near-Jerusalem first preference; later openness to other hosts | Same | Recorded as stated preference, not requirement-in-perpetuity |
-| The Third Temple identification | Canon-explicit | The single most weight-bearing clause; see the discipline row below |
+| The directive: reception structure on extraterritorial ground; the inaugural meetings | TBWTT-6:21–22 | Canon-explicit; no country is named |
+| The specification history: 1973, 1975, 1997 | TBWTT-6:21–22; ETTMTTP-2:104, 2:122; message of December 13, 1997 (2005 edition, pp. 358–360) | The staged history is itself part of the record |
+| The request to the State of Israel for a territory near Jerusalem; later opened to all nations | ETTMTTP-2:104, 2:122; message of 1997 | Recorded as a request, not a requirement in perpetuity |
+| The Third Temple identification | Raël, 2005 edition; the corpus | **Not in the messages**; the single most weight-bearing clause; see the discipline row below |
 
 ## The comparative discipline row
 
@@ -31,7 +31,7 @@ and `contested`.
 | Account | Force |
 | --- | --- |
 | Institutional anchor | The embassy as the movement's legitimacy project; functional whether or not built (aliens-adored carries the diplomatic history, metadata_only) |
-| Temple appropriation | The mapping informs about the canon, not the expectation |
+| Temple appropriation | The mapping informs about its makers, not the expectation |
 | Diplomatic impossibility | Extraterritoriality of the required kind may have no path, making the condition unfalsifiable in practice |
 
 ## Dependency summary

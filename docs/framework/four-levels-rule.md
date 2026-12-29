@@ -1,8 +1,8 @@
 ---
 title: The Four Levels as the canon's weighing rule
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.1.1
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0041
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: Israel as the creators' chosen and descended people
 status: accepted
-version: 0.1.2
-last_reviewed: 2026-11-08
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0076
 ---
 
@@ -49,7 +49,15 @@ stage for the `/wiki/hebrews/` entry.
 - **Tutelage.** TBWTT-3:9–10 (liberation); 3:140–142 (dispersion);
   3:225 and 5:24–25 (return as a sign).
 
+- **The later message.** The message of December 13, 1997 (2005 edition,
+  pp. 358–360) gives the title of chosen people to those who recognize the
+  Elohim.
+
 ## Containment: what this record must never be used for
+
+- **No use against Jews.** The 1997 words on "the real Jews" are read as a
+  statement about a task that has changed hands. Who is a Jew is for Jews to
+  say.
 
 - **No genetics.** The canon never says "genetic", and no
   population-genetic evidence is asserted. Wiki prose that calls the
@@ -101,6 +109,8 @@ stage for the `/wiki/hebrews/` entry.
 As in the machine record.
 
 ## Public derivatives
+
+The machine record holds the full list.
 
 - `wheelofheaven/data-content:timeline/age-of-cancer.md`
 - `wheelofheaven/data-content:wiki/eden.md`

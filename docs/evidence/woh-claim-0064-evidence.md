@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The neo-euhemerist method"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0064
 ---
 
@@ -21,8 +21,9 @@ practice, checkable against the methodology entries and the articles
 that apply the method. The inherited components are registered at
 their own access levels: Sendy's hologram passage (*L'Ère du
 Verseau*, ch. 18) at excerpt access — the French text and translation
-carried in the corpus's own entry — and Biglino's three-step
-procedure at metadata_only. The corpus's two declared extensions
+carried in the corpus's own entry — and Biglino's
+procedure at metadata_only, in the corpus's summary of his rule *fare finta
+che…* in three steps. The corpus's two declared extensions
 (precessional architecture; ongoing-alliance frame) distinguish its
 method from both inherited programs.
 

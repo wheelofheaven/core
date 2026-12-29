@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0020",
   "title": "The contact reports as the canon's provenance",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The Raelian canon originates in two reported contact events: Claude Vorilhon's reported encounter of December 13, 1973 at the Puy-de-Lassolas crater near Clermont-Ferrand, producing the six-day teaching published as The Book Which Tells the Truth, and the reported second contact of October 7, 1975, producing Extra-Terrestrials Took Me to Their Planet; the reports themselves — as publication history and movement founding — are documented fact, and everything the framework builds stands on these reports as reports.",
+  "statement": "The three Raëlian books originate in two reported contact events: Claude Vorilhon's reported encounter of December 13, 1973 at the Puy-de-Lassolas crater near Clermont-Ferrand, producing the six-day teaching published as The Book Which Tells the Truth, and the reported second contact of October 7, 1975, producing Extra-Terrestrials Took Me to Their Planet; two later messages, dated March 14, 1978 and December 13, 1997, rest on separate reports; the reports themselves — as publication history and movement founding — are documented fact, and everything the framework builds stands on these reports as reports.",
   "claim_kind": "source_report",
   "framework_relation": "contextual",
   "evidence_status": [
@@ -22,7 +22,8 @@
       "The historicity of the reported encounters, which is exactly what this record does not assert; that question belongs to woh-claim-0001 and its evidence discipline",
       "The content of the messages, carried by the claims that cite them",
       "Biographical claims about Vorilhon beyond the report-and-publication history",
-      "Any authentication argument from the reports' internal features"
+      "Any authentication argument from the reports' internal features",
+      "How the messages of 1978 and 1997 are said to have been received, beyond their dates and their printing in the edition of 2005"
     ]
   },
   "source_references": [
@@ -38,6 +39,12 @@
       "locator": "The October 7, 1975 report and the second message's frame",
       "role": "canonical_basis",
       "access": "project_digitization"
+    },
+    {
+      "source_id": "intelligent-design-message-from-the-designers",
+      "locator": "Messages dated March 14, 1978 (p. 357) and December 13, 1997 (pp. 358-360)",
+      "role": "canonical_basis",
+      "access": "excerpt"
     },
     {
       "source_id": "aliens-adored",
@@ -69,5 +76,5 @@
     "wheelofheaven/data-content:articles/the-religion-of-religions.md",
     "wheelofheaven/data-content:wiki/puy-de-lassolas-encounter.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

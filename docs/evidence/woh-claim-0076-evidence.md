@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: Israel as the creators' chosen and descended people"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-11-08
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0076
 ---
 
@@ -21,6 +21,7 @@ tradition, so their agreement counts as one source, not three.
 | Jews as direct descendants through the Genesis 6 unions | ETTMTTP-2:104, 2:123 | Canon-explicit |
 | Reader's contradiction question; harmonization with « peut-être » | LWTE-1:17–18 | Canon-explicit; **tentative; Raël's commentary voice** (his answer to a reader) |
 | Message entrusted and kept | TBWTT-4:35; ETTMTTP-2:124 | Canon-explicit |
+| The title given to those who recognize the Elohim | Message of December 13, 1997 (2005 edition, pp. 358–360) | Canon-explicit; under the record's limits, never against Jews |
 | Bible preserved as testimony | TBWTT-5:25, 5:31 | Canon-explicit |
 | Liberation, dispersion, return | TBWTT-3:9–10, 3:140–142, 3:225, 5:24–25 | Canon-explicit; Babel (2:72, 2:76) is woh-claim-0017's, the Persian and Greek emissaries (3:214) woh-claim-0006's |
 | Conditional State-of-Israel statements | ETTMTTP-2:104, 2:122–127 | **Excluded**; woh-claim-0015 and woh-claim-0016 |

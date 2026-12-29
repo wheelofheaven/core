@@ -1,8 +1,8 @@
 ---
 title: Continental breakup at the Flood
 status: accepted
-version: 0.3.1
-last_reviewed: 2026-09-15
+version: 0.4.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0071
 ---
 
@@ -47,9 +47,11 @@ that the consequence get its own record. This specification is the
 reverse-pilot extraction of what the wiki entries and the corrected article
 already say.
 
-## What the canon says, and where
+## What the sources say, and where
 
-Two tiers of source, of different standing, kept distinct:
+The canon is the message text (1). The essay (2) and Raël's own answers (3)
+are outside it (ADR 0018); the breakup of the continent by the strike is
+the corpus's reading, taken from the essay:
 
 1. **The message text** (*The Book Which Tells the Truth*, ch. 2). ¶14:
    the creators studied the seabed and, "by means of fairly powerful
@@ -84,7 +86,7 @@ Two tiers of source, of different standing, kept distinct:
    Création*). Asked how a 25,000-year-old continent could have drifted
    thousands of kilometres, he answers that « au commencement, ils
    s'éloignaient de plusieurs centaines de kilomètres chaque année »
-   (¶31). The corpus registers this as the canon's commentary layer on
+   (¶31). The corpus registers this as Raël's commentary on
    dating and drift. It does not adopt non-constant decay as a reconciling
    mechanism: the record keeps the planet's deep age and offers no
    mechanism, and a stated mechanism would still be a new record.

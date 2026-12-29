@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: Continental breakup at the Flood"
 status: draft
-version: 0.3.0
-last_reviewed: 2026-09-15
+version: 0.4.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0071
 ---
 
@@ -20,7 +20,7 @@ whose French (1979) and English (2005) columns are different texts under
 shared paragraph numbers. Rows below name the column; `E p.` is the 2005
 English combined edition by printed page.
 
-## Canonical layer — tier (a), the message text
+## Canonical layer — the message text
 
 | Item | Locator | Status |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ English combined edition by printed page.
 The message text establishes the single continent, the later drift, and
 the strike. It does not say the strike broke the continent.
 
-## Canonical layer — tier (b), Terrusse's essay
+## Outside the canon — Terrusse's essay (ADR 0018)
 
 Marcel Terrusse, chemical engineer and Raëlian guide, *Raelism Through the
 Eyes of Science*, §2 "A New Hypothesis for the History of Humanity", printed
@@ -49,7 +49,7 @@ E p. 327. Absent from the 2005 French combined edition.
 | Geological and climatic upheaval; the survivors' return to an unrecognizable continent | E p. 332; D English `n=43–44` | Signed essay |
 | Dinosaurs and other large reptiles not re-implanted after the Flood | D French `n=54` | Signed essay; bears on `wiki/dragons.md`, not on this record |
 
-## Canonical layer — tier (c), Raël's commentary
+## Outside the canon — Raël's commentary (ADR 0018)
 
 | Element | Locator | Grade |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ E p. 327. Absent from the 2005 French combined edition.
 | Account | Force |
 | --- | --- |
 | Montgomery, *The Rocks Don't Lie* (publisher description) | A working geologist's case that the strata cannot be one recent flood's deposit; "the founders of modern creationism based their irrational view of a global flood on a perceptive critique of geology"; applies to the corpus's reading as much as to the young-earth one |
-| Commentary-not-message | Now a settled fact about authorship (Terrusse, not Raël) joined to an open question about weight; if a guide's signed essay carries no canonical weight, the canonical core shrinks to TBWTT ¶14 and ¶58 |
+| Commentary-not-message | Now a settled fact about authorship (Terrusse, not Raël) and about weight: a guide's signed essay is not canon (ADR 0018), so the canonical core is TBWTT ¶14 and ¶58 |
 | Flood-geology inheritance | Rapid burial, petroleum from catastrophic burial, fossils as casualties are Whitcomb–Morris arguments with documented failures; the corpus differs in agent and date only |
 | The citation's limits | Nehring's ring is real and unexplained in 1978, but it is plotted on a 180-million-year reconstruction; it supports the pattern, not the recent strike |
 

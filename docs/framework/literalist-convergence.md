@@ -1,8 +1,8 @@
 ---
 title: The literalist convergence
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0042
 ---
 
@@ -10,11 +10,12 @@ claim_id: woh-claim-0042
 
 ## Exact proposition
 
-Independent readers with different starting points, methods, and stakes
+Readers with different starting points, methods, and stakes
 — Sendy (1963, the first finished statement, with a falsifiable lunar
 wager he lost), Biglino (the publisher-sanctioned interlinear translator
-whose literalism outlived his commission), Wallis (the serving
-archdeacon reading from inside the church) — arrived at plural,
+whose literalism outlived his commission), Wallis (who by his
+own account served as an Anglican archdeacon and has left the office) —
+arrived at plural,
 physical, mortal Elohim readings of the same Hebrew texts. The corpus
 registers the convergence as reception evidence for the reading's
 availability in the texts, with the shared-idiom objection carried in

@@ -1,8 +1,8 @@
 ---
 title: The UAP-era reception posture
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0057
 ---
 
@@ -33,6 +33,11 @@ the one evidence stream its subject invites — is carried as the
 record's sharpest critique, answered only by the one exception the
 second trigger names: an official, verified disclosure event is the one
 development the separation does not firewall.
+
+The corpus may read public developments, such as the founding of the U.S.
+Space Force and the release of files under PURSUE, as signs of the age
+(`TBWTT-4:104`, `6:28`), labelled as its own reading. A sign in this sense
+is not evidence that the framework is true.
 
 The milieu-dependence objection (the movement's UFO-culture history
 against the corpus's distance) is preserved; the journalists are not

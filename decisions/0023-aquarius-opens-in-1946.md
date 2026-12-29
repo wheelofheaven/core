@@ -25,7 +25,8 @@ first atomic explosions. The canon counts 1946 as year 1 of the new era
 The founder ruled on 2026-12-23:
 
 1. The Age of Aquarius runs from 1946 to 4106 CE, a full 2,160 years.
-2. The Age of Pisces ends in 1946 and therefore lasts 2,156 years.
+2. The Age of Pisces ends in 1946 and therefore lasts about 2,155 years
+   (there is no year zero; corrected from 2,156 on 2026-12-29).
 3. All earlier ages keep their published boundaries.
 4. The 1950 rounding is dropped, together with the wording that presented
    it as a second, astronomical boundary.

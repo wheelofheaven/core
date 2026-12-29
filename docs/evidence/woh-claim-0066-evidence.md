@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The canon's quotation layer"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0066
 ---
 
@@ -27,9 +27,10 @@ identification at corpus-claim rather than per-quotation strength.
 
 ## The provenance clause
 
-The Dhorme-in-hand-at-the-contact detail is the canon's self-report,
-carried at `woh-claim-0020`'s grade — registered, not independently
-established.
+The narrative mentions a Bible and names no edition. Steve Maridor's
+thesis (Neuchâtel, 2009, p. 83) reports that the first printing's
+bibliography has one title, Dhorme's Pléiade Bible. The printing itself has
+not been inspected.
 
 ## Controls
 

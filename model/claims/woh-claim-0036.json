@@ -93,7 +93,8 @@
   ],
   "controlling_document": "../../docs/framework/design-signature-natural-designers.md",
   "public_derivatives": [
-    "wheelofheaven/data-content:articles/the-signature-and-the-designers.md"
+    "wheelofheaven/data-content:articles/the-signature-and-the-designers.md",
+    "wheelofheaven/data-content:wiki/intelligent-design.md"
   ],
   "last_reviewed": "2026-11-10"
 }

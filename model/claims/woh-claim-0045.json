@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0045",
   "title": "The Alliance as covenant-born body",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The Alliance is the corpus's name for the formal cross-civilizational relationship structuring the long history between the Elohim and the Eden-lineage human population: constituted at the post-Flood Noahic covenant between the exiled creators and the surviving humans, persisting through the conflict's settlement (which pardoned the exiles without unmaking the human covenant), and standing behind the later engagement institutions the framework records; the systematization of scattered canonical covenant material into one named body is corpus development at speculative grade.",
+  "statement": "The Alliance is the corpus's name for the formal cross-civilizational relationship structuring the long history between the Elohim and the Eden-lineage human population: constituted at the post-Flood Noahic covenant between the exiled creators and the surviving humans, renewed (on the corpus's reading) with Abraham and at Sinai, persisting through the conflict's settlement (which pardoned the exiles without unmaking the human covenant), and standing behind the later engagement institutions the framework records; the systematization of scattered canonical covenant material into one named body is corpus development at speculative grade.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -16,6 +16,7 @@
   "scope": {
     "includes": [
       "The constitution reading: the Noahic covenant as the alliance's founding instrument (the biblical covenant read as treaty memory, alongside the woh-claim-0010 episode)",
+      "The renewal reading, the corpus's own: the covenants with Abraham (Genesis 15 and 17) and at Sinai (Exodus 24) read as renewals of the same relationship; the French of the messages has one word, 'alliance', for all of them",
       "The persistence reading: the settlement of woh-claim-0008 pardons the exiles and leaves the human covenant standing — the alliance as the through-line",
       "The systematization disclosure: the canon narrates covenants and cooperation; the single named body with continuous institutional existence is the corpus's organizing construct, and the record says so"
     ],
@@ -36,7 +37,7 @@
     },
     {
       "source_id": "genesis",
-      "locator": "GEN-WOH-9:1-17 (the Noahic covenant: the grant, the prohibitions, the sign)",
+      "locator": "GEN-WOH-9:1-17 (the Noahic covenant: the grant, the prohibitions, the sign); Genesis 15 and 17 (the covenant with Abraham)",
       "role": "primary_text",
       "access": "project_digitization"
     }
@@ -67,5 +68,5 @@
     "wheelofheaven/data-content:wiki/noahic-covenant.md",
     "wheelofheaven/data-content:wiki/abraham.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

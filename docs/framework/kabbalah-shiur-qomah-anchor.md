@@ -1,8 +1,8 @@
 ---
 title: The Kabbalah ranking and its Shi'ur Qomah anchor
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0021
 ---
 
@@ -15,8 +15,8 @@ two stature figures — 236,000 parasangs, and heels of 30 million — and
 both figures are genuinely attested in the Shi'ur Qomah tradition
 transmitted within the Hekhalot literature. The corpus reads the
 correspondence as the canon engaging a real, identifiable textual
-tradition; the light-second gloss is the article's interpretive
-development, carried at its own strength.
+tradition. The light-second reading of the parasang is the first book's own
+(`TBWTT-5:52`); the article works it out at its own strength.
 
 An `interpretation` with framework relation `comparative` and public
 label `inferred`, matching the published Explainer.

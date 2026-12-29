@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: Jesus as alliance project"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0037
 ---
 
@@ -15,7 +15,7 @@ Serves [`woh-claim-0037`](../framework/jesus-alliance-project.md).
 
 | Element | Locator | Grade |
 | --- | --- | --- |
-| Paternity; prepared mission; message-function of the ministry | TBWTT's Jesus material | Canon-explicit |
+| Paternity ("one of their own"); prepared mission; message-function of the ministry | TBWTT-4:3, 4:93 | Canon-explicit; Yahweh is named as the father only at LWTE-2:87 |
 | Healings as advanced medicine; resurrection via recreation | Same; the mechanism is woh-claim-0029's | Canon-explicit re-description |
 | The figure among the recreated; return-era role | ETTMTTP | Canon-explicit |
 

@@ -1,8 +1,8 @@
 ---
 title: The Year One unsealing reading
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0026
 ---
 
@@ -10,10 +10,10 @@ claim_id: woh-claim-0026
 
 ## Exact proposition
 
-The Dead Sea Scrolls came to light in the winter of 1946/47 — the first
-year of the era the canon counts from the 1945/1946 threshold — and the
-corpus reads the timing as an instance of the Apocalypse-as-unveiling:
-the oldest biblical manuscripts surfacing in the opening year of the
+The Dead Sea Scrolls came to light between November 1946 and February
+1947, as the first year of the era that the canon counts from 1946 ended.
+The corpus reads the timing as an instance of the Apocalypse-as-unveiling:
+the oldest biblical manuscripts surfacing at the opening of the
 period designated for the uncovering of what was concealed.
 
 An `interpretation` with framework relation `derived` (from the

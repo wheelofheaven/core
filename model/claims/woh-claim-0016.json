@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0016",
   "title": "The Embassy as the Third Temple",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The canon directs the construction of an embassy — a designated physical structure on land granted extraterritorial status — to receive the official arrival of the Elohim and host the inaugural meetings with humanity's representatives, with specifications given in the 1973 contact and elaborated later, a stated first preference for Israel near Jerusalem, and an explicit identification of the embassy with the Third Temple of Jewish expectation; the corpus records that identification as canon-explicit and mainstream-unendorsed.",
+  "statement": "The canon directs the construction of an embassy — a designated physical structure on land granted extraterritorial status — to receive the official arrival of the Elohim and host the inaugural meetings with humanity's representatives, with specifications given in the 1973 contact, a request for a site near Jerusalem added in 1975 and opened to every nation in 1997; the identification of the embassy with the Third Temple of Jewish expectation is Raël's (2005) and the corpus's, and the messages themselves do not make it.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -16,8 +16,8 @@
   "scope": {
     "includes": [
       "The directive and its function: reception structure, extraterritorial status, the inaugural meetings — as the condition-structure of the return recorded in woh-claim-0015",
-      "The specification history: given in the 1973 contact, elaborated in later communications, including the stated first preference for Israel near Jerusalem and the subsequent openness to other host countries",
-      "The Third Temple identification, which is canon-explicit: the embassy read as the temple of Jewish apocalyptic expectation — recorded with the comparative discipline that Jewish temple expectation is its own tradition whose irreducible content this identification does not exhaust"
+      "The specification history: the first book gives the building and its neutral ground and names no country (TBWTT-6:21-22); the second asks the State of Israel for a territory near Jerusalem (ETTMTTP-2:104, 2:122); the message of December 13, 1997 opens the request to every nation",
+      "The Third Temple identification, which is Raël's own (2005) and the corpus's: the words 'third temple' stand in none of the three books. The embassy is read as the temple of Jewish apocalyptic expectation — recorded with the comparative discipline that Jewish temple expectation is its own tradition whose irreducible content this identification does not exhaust"
     ],
     "excludes": [
       "Any claim that host-country decisions validate or invalidate the premise",
@@ -29,16 +29,22 @@
   "source_references": [
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "'The New Commandments — Your Mission' (the embassy directive and the Israel preference)",
+      "locator": "TBWTT-6:21-22 (the residence, its rooms and the neutral ground recognized as an embassy; no country is named)",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
     },
     {
       "source_id": "extraterrestrials-took-me-to-their-planet",
-      "locator": "The second message's elaboration of the embassy specifications",
+      "locator": "ETTMTTP-2:104, 2:122 (the request to the State of Israel for a territory near Jerusalem)",
       "role": "canonical_basis",
       "access": "project_digitization"
+    },
+    {
+      "source_id": "intelligent-design-message-from-the-designers",
+      "locator": "Message of December 13, 1997, pp. 358-360 (the request opened to all nations; the terms for the site); Author's Postscript, pp. 367-369 (Raël's own account)",
+      "role": "canonical_basis",
+      "access": "excerpt"
     },
     {
       "source_id": "aliens-adored",
@@ -76,5 +82,5 @@
     "wheelofheaven/data-content:wiki/third-temple.md",
     "wheelofheaven/data-content:wiki/new-jerusalem.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

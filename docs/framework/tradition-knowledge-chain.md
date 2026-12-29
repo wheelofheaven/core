@@ -1,8 +1,8 @@
 ---
 title: The Tradition as preserved knowledge chain
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0046
 ---
 
@@ -15,7 +15,8 @@ preserved knowledge handed down within esoteric lineages — the
 *shalshelet ha-Kabbalah* above all — traced, on the framework's reading,
 to instruction originating with the creators. It connects the canon's
 closest-to-truth ranking (`woh-claim-0021`) with the encoding cluster
-(0014/0044).
+(0014/0044). The messages do not recommend inherited teaching as such:
+`ETTMTTP-2:28` speaks against building the present on the past.
 
 An `interpretation`, `derived`, `speculative`.
 

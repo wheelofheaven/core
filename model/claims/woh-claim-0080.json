@@ -83,6 +83,9 @@
     "A passage of dictated text, including words of the Elohim reported in chapter 2 of Let's Welcome the Extraterrestrials (canon per ADR 0019), is found to bear on the chronology of life."
   ],
   "controlling_document": "../../docs/framework/compressed-chronology-of-terrestrial-life.md",
-  "public_derivatives": [],
+  "public_derivatives": [
+    "wheelofheaven/data-content:wiki/dragons.md",
+    "wheelofheaven/data-content:wiki/intelligent-design.md"
+  ],
   "last_reviewed": "2026-11-22"
 }

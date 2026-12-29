@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0035",
   "title": "The canon as serial dictation",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "Read as a textual corpus, the canon is a serial dictation: received in discrete reported sessions (six mornings in 1973, one October night in 1975) and released across six years in three books by a reporter who retained editorial control of his own revelation throughout — a compositional profile that discourse analysis can characterize (a consistent principal speaker, staged disclosure, retrospective framing of earlier books by later ones) independently of the encounters' historicity.",
+  "statement": "Read as a textual corpus, the canon is a serial dictation: received in discrete reported sessions (six mornings in 1973, one October night in 1975, and 'The Keys', written down after the journey of 1975 as dictated through Raël) and released across six years in three books by a reporter who retained editorial control of his own revelation throughout — a compositional profile that discourse analysis can characterize (a consistent principal speaker, staged disclosure, retrospective framing of earlier books by later ones) independently of the encounters' historicity.",
   "claim_kind": "interpretation",
   "framework_relation": "contextual",
   "evidence_status": [
@@ -23,7 +23,7 @@
       "Historicity of the encounters (woh-claim-0001's burden) and the reports' documentation (woh-claim-0020's)",
       "Authenticity adjudication; the profile is compatible with reception and with authorship, and the record does not choose",
       "Psychological claims about the reporter",
-      "Extension of the analysis to the movement's later, post-canonical texts"
+      "Extension of the analysis to the movement's later texts, and to the messages of 1978 and 1997, which stand outside the three books"
     ]
   },
   "source_references": [
@@ -36,7 +36,7 @@
     },
     {
       "source_id": "extraterrestrials-took-me-to-their-planet",
-      "locator": "The 1975 session and the second book's retrospective framing of the first",
+      "locator": "The 1975 session and the second book's retrospective framing of the first; 2:132 and 3:259 ('The Keys' presented as dictated by the Elohim through Raël)",
       "role": "canonical_basis",
       "access": "project_digitization"
     },
@@ -76,5 +76,5 @@
     "wheelofheaven/data-content:articles/six-mornings-six-years.md",
     "wheelofheaven/data-content:wiki/puy-de-lassolas-encounter.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

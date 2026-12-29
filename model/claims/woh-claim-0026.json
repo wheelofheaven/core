@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0026",
   "title": "The Year One unsealing reading",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The Dead Sea Scrolls came to light in the winter of 1946/47 — the first year of the era the canon counts from the 1945/1946 threshold — and the corpus reads the timing as an instance of the Apocalypse-as-unveiling: the oldest biblical manuscripts surfacing in the opening year of the period the canon designates for the uncovering of what was concealed; the reading is synthesis on a coincidence of dates, labelled speculative, with the discovery history itself carried at documentary strength.",
+  "statement": "The Dead Sea Scrolls came to light between November 1946 and February 1947, as the first year of the era that the canon counts from 1946 ended, and the corpus reads the timing as an instance of the Apocalypse-as-unveiling: the oldest biblical manuscripts surfacing at the opening of the period the canon designates for the uncovering of what was concealed; the reading is synthesis on a coincidence of dates, labelled speculative, with the discovery history itself carried at documentary strength.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -16,7 +16,7 @@
   "scope": {
     "includes": [
       "The documentary layer at full strength: the discovery chronology (winter 1946/47), the acquisition and authentication history the Explainer narrates, and the scholarly dating of the manuscripts",
-      "The calendrical fact: the canon's era opens at the 1945/1946 threshold, so the discovery falls in its first year",
+      "The calendrical fact: the canon's year one is the calendar year 1946 (ETTMTTP-3:172), so a find dated between November 1946 and February 1947 falls as that year ended",
       "The unveiling reading, labelled speculative: the timing read as an instance of the Apocalypse-as-unveiling recorded in woh-claim-0015 — a meaningful surfacing, not an asserted intervention"
     ],
     "excludes": [
@@ -70,5 +70,5 @@
     "wheelofheaven/data-content:articles/unsealed-in-year-one.md",
     "wheelofheaven/data-content:wiki/dead-sea-scrolls.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

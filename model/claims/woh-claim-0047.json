@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0047",
   "title": "Cosmic competition among created humanities",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "Per the canon as the corpus organizes it, Earth's humanity is one of multiple humanities created by the Elohim on multiple worlds, each evaluated against the same maturity standard — the threshold coupling of woh-claim-0031 — with the outcome determining whether a humanity inherits its creators' level or destroys itself; the multi-world evaluation frame is canon-stated, and its competitive articulation is the corpus's organizing construct.",
+  "statement": "Per the canon as the corpus organizes it, Earth's humanity is one of multiple humanities created by the Elohim on multiple worlds, each evaluated against the same maturity standard — the threshold coupling of woh-claim-0031 — with the outcome determining whether a humanity inherits its creators' level or destroys itself; the multi-world evaluation is canon-stated, and so is the word: the first book speaks of 'several competing humanities' (TBWTT-3:113) and of planets 'put in competition' for the creators' inheritance (4:55, 4:88).",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -18,10 +18,10 @@
       "The multi-world layer, canon-stated: the Elohim created humanities on other worlds; Earth's is not the only project",
       "The evaluation layer: each humanity faces the maturity test woh-claim-0031 records for Earth's",
       "The chain continuation: successful humanities become creators in turn (woh-claim-0030's forward direction)",
-      "The articulation disclosure: 'competition' as a frame is the corpus's; the canon states plurality and evaluation, not a contest between humanities"
+      "The competition as the canon states it: the humanity that progresses most receives the inheritance, and one that does not progress would be dominated and annihilated (TBWTT-4:55, 4:88). The corpus reports the second clause and does not build on it"
     ],
     "excludes": [
-      "Inter-humanity contact or rivalry narratives; no such content is canon-stated",
+      "Contact or conflict between humanities beyond what the canon states; the message of March 14, 1978 speaks of contact with another created people and mentions no contest",
       "Population or location claims about the other humanities",
       "Any ranking of Earth's standing; the corpus models no scoreboard",
       "Fermi-paradox apologetics; the record does not deploy the frame to explain silence"
@@ -30,7 +30,7 @@
   "source_references": [
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "The multiple-worlds creation statements within the messages",
+      "locator": "TBWTT-3:113 ('several competing humanities'); 4:49 (two other planets with created humanities); 4:55, 4:88 (the planets put in competition; the inheritance)",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
@@ -40,6 +40,12 @@
       "locator": "The second message's development of the plurality and the evaluation standard",
       "role": "canonical_basis",
       "access": "project_digitization"
+    },
+    {
+      "source_id": "intelligent-design-message-from-the-designers",
+      "locator": "Message of March 14, 1978, p. 357 (contact with another people created by the Elohim)",
+      "role": "canonical_basis",
+      "access": "excerpt"
     }
   ],
   "dependencies": [
@@ -53,8 +59,8 @@
       "statement": "The multiple-humanities frame functions motivationally (the test is real because others have passed and failed); its content is exhortation, not cosmology."
     },
     {
-      "id": "alt-0047-frame-overreach",
-      "statement": "'Competition' adds a contest the canon does not state; the corpus's articulation risks importing game-dynamics into an evaluation frame."
+      "id": "alt-0047-earthly-model",
+      "statement": "A competition for an inheritance is an earthly model, the rivalry of heirs or of states in the Cold War, set among the stars; the image tells us about 1973."
     }
   ],
   "revision_triggers": [
@@ -67,5 +73,5 @@
     "wheelofheaven/data-content:wiki/cosmic-competition.md",
     "wheelofheaven/data-content:wiki/xenobiology.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

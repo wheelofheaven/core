@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: Babel as the pardon expedition"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-15
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0017
 ---
 
@@ -22,8 +22,8 @@ Serves [`woh-claim-0017`](../framework/babel-pardon-expedition.md).
 
 | Element | Locator | Grade |
 | --- | --- | --- |
-| The post-flood recovery project; the craft; the joint human-exile effort; the Council intervention and dispersal | TBWTT chs. 2–3 | Canon-explicit (`framework`) |
-| The motive: a pardon delegation — peace-seeking, not defiance | Corpus reading | **Inferred, and labelled inside the record**; the Genesis narrative does not state the motive, and the canon's account is read toward it rather than quoting it |
+| The post-flood recovery project; the craft; the joint human-exile effort; the intervention of the people of the planet and the dispersal | TBWTT-2:72–76 | Canon-explicit (`framework`) |
+| The motive: to obtain the forgiveness of the home planet | TBWTT-2:72 | Canon-explicit (`framework`); the Genesis narrative does not state it |
 
 ## Critical layer
 
@@ -37,8 +37,8 @@ Serves [`woh-claim-0017`](../framework/babel-pardon-expedition.md).
 
 - An episode record within `woh-claim-0008`'s conflict, sibling to the
   Flood record (`woh-claim-0010`); depends on `woh-claim-0001` and 0008.
-- The two-grade structure (event canon-explicit; motive inferred) is the
-  record's distinctive feature — this is the corpus's canonical example of
-  an inferred step riding inside a framework record, kept visible.
+- Event and motive are both canon-explicit. What Genesis itself says of the
+  motive ("let us make a name") stands against the canon's account and is
+  carried in the critical layer.
 - Excluded territory (historical linguistics; site identification; the
   redactor's understanding) marks the drift lines for derived prose.

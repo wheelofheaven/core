@@ -1,8 +1,8 @@
 ---
 title: The Sodom strike
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0062
 ---
 
@@ -23,16 +23,14 @@ An `interpretation`, `derived`, `framework`.
 
 ## The dependencies and the discipline
 
-The record's two dependencies are structural: `woh-claim-0017`
+The first dependency is structural: `woh-claim-0017`
 supplies the rebels (the episode makes no sense without the post-Babel
-dispersal it reverses), and `woh-claim-0022` receives the episode's
-named consequence — the reversal of the Serpent symbolism from
-positive emblem to negative, which the corpus reads as feeding the
-later Devil conflation. The disciplinary exclusion is geological: the
-Dead Sea basin is carried as the reading's claimed trace at
-*consonance* grade, with the mainstream account (tectonic origin on
-the Dead Sea Transform, evaporative salinity) registered against it
-in full — the basin is never evidence for the strike, and no site
+dispersal it reverses), and `woh-claim-0022` carries the exiled
+faction, whose fortunes the episode touches. The change of the Serpent
+from a positive emblem to a negative one belongs to a much later time and
+is not a consequence of this event. The disciplinary exclusion is
+geological: the Dead Sea basin is tectonic, on the Dead Sea Transform, and
+far older than the event. It is not a trace of the strike, and no site
 archaeology or airburst thesis is enlisted. The reception history's
 sexual-ethics reading is left to the tradition; the corpus reads
 political-military rebellion.

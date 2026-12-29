@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0041",
   "title": "The Four Levels as the canon's weighing rule",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lifecycle": "accepted",
   "statement": "The canon proposes a rule for weighing any situation at four levels — against infinity, against the Elohim as humanity's creators, against human society, and against the individual self — with love as the constant across all four; this record carries the rule as the canon's explicit ethical method, recorded and citable as proposal, not endorsed as the corpus's own ethics.",
   "claim_kind": "normative_recommendation",
@@ -28,14 +28,14 @@
   "source_references": [
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "The four-levels teaching within the messages' ethical material",
+      "locator": "Background only: the first book does not contain the rule",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
     },
     {
       "source_id": "extraterrestrials-took-me-to-their-planet",
-      "locator": "The second message's development of the weighing frame",
+      "locator": "ETTMTTP-3:4-9 (the four levels, with love as the constant); 3:19 (taught to the child); 3:110-111 (the daily meditation). Raël's own answer on the rule: LWTE-1:105-108",
       "role": "canonical_basis",
       "access": "project_digitization"
     }
@@ -63,5 +63,5 @@
   "public_derivatives": [
     "wheelofheaven/data-content:wiki/four-levels.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

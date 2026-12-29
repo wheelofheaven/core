@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0042",
   "title": "The literalist convergence",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "Independent readers with different starting points, methods, and stakes — Jean Sendy (1963, the first finished statement, with a falsifiable lunar wager he lost), Mauro Biglino (a publisher-sanctioned interlinear translator whose literalism outlived his commission), and Paul Wallis (a serving Anglican archdeacon reading from inside the church) — arrived at plural, physical, mortal Elohim readings of the same Hebrew texts; the corpus registers the convergence as significant reception evidence while carrying in full the objection that a shared modern idiom, not a shared correct referent, may drive it.",
+  "statement": "Readers with different starting points, methods, and stakes — Jean Sendy (1963, the first finished statement, with a falsifiable lunar wager he lost), Mauro Biglino (a publisher-sanctioned interlinear translator whose literalism outlived his commission), and Paul Wallis (who by his own account served as an Anglican archdeacon and has left the office) — arrived at plural, physical, mortal Elohim readings of the same Hebrew texts; the corpus registers the convergence as significant reception evidence while carrying in full the objection that a shared modern idiom, not a shared correct referent, may drive it.",
   "claim_kind": "interpretation",
   "framework_relation": "contextual",
   "evidence_status": [
@@ -15,8 +15,8 @@
   "public_label": "inferred",
   "scope": {
     "includes": [
-      "The three documented cases at their own strength: Sendy's 1963 statement and its explicit falsifiable wager (lunar installations, staked on Apollo — and lost, a failure the corpus treats as the model of honest staking rather than an embarrassment to bury); Biglino's interlinear-translation path into literalism; Wallis's intra-church path (whose serpent-case discipline woh-claim-0022 already carries)",
-      "The independence audit: different decades, confessions, languages, and professional stakes — the features that make the convergence more than one milieu talking to itself",
+      "The three documented cases at their own strength: Sendy's 1963 statement and its explicit falsifiable wager (lunar installations, staked on Apollo — and lost, a failure the corpus treats as the model of honest staking rather than an embarrassment to bury); Biglino's interlinear-translation path into literalism; Wallis's path out of church ministry (whose serpent-case discipline woh-claim-0022 already carries)",
+      "The independence audit: different decades, confessions, languages, and professional stakes, set against one known tie: Wallis has worked with Biglino since 2022, so only the readings published before that count as separate",
       "The registration discipline: convergence is registered as reception evidence for the reading's availability in the texts, never as demonstration of its truth; the structure-severed-from-etymology rule applies to every case"
     ],
     "excludes": [
@@ -41,7 +41,7 @@
     },
     {
       "source_id": "escaping-from-eden",
-      "locator": "The intra-church reading (the serpent-case engagement carried by woh-claim-0022)",
+      "locator": "The reading of a former archdeacon (the serpent-case engagement carried by woh-claim-0022)",
       "role": "comparative",
       "access": "metadata_only"
     }
@@ -74,5 +74,5 @@
     "wheelofheaven/data-content:wiki/mauro-biglino.md",
     "wheelofheaven/data-content:wiki/paul-wallis.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

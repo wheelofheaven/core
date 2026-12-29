@@ -69,7 +69,8 @@
   ],
   "controlling_document": "../../docs/framework/threshold-choice.md",
   "public_derivatives": [
-    "wheelofheaven/data-content:wiki/apocalypse.md"
+    "wheelofheaven/data-content:wiki/apocalypse.md",
+    "wheelofheaven/data-content:wiki/golden-age.md"
   ],
   "last_reviewed": "2026-08-16"
 }

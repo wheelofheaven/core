@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The antediluvian civilization"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0019
 ---
 
@@ -16,7 +16,7 @@ Serves [`woh-claim-0019`](../framework/antediluvian-civilization.md).
 | Element | Locator | Grade |
 | --- | --- | --- |
 | The pre-Flood population, the exiled faction's involvement, the development preceding the decision | TBWTT ch. 2 | Canon-explicit |
-| The span's dating (Leo through Cancer, c. 11,375–6,690 BCE) | The corpus's Model-C lattice under `woh-claim-0003` | Corpus chronology, not genealogical arithmetic |
+| The span's dating (about 11,375 to 6,690 BCE; the Age of Leo opens in 11,010 BCE) | The corpus's Model-C lattice under `woh-claim-0003` | Corpus chronology, not genealogical arithmetic |
 
 ## Memory layer
 

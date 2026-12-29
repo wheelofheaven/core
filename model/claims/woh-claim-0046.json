@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0046",
   "title": "The Tradition as preserved knowledge chain",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
   "statement": "The Tradition is the corpus's name for the cross-cultural body of preserved knowledge — cosmic, astronomical, religious, and technical — handed down within esoteric teaching lineages (the shalshelet ha-Kabbalah above all) and traced, on the framework's reading, to instruction originating with the creators; the chain reading connects the canon's closest-to-truth ranking of the Kabbalah (woh-claim-0021) with the encoding claims of the precessional cluster, and its systematization into one named continuum is corpus development at speculative grade.",
   "claim_kind": "interpretation",
@@ -23,16 +23,29 @@
       "Perennialist doctrine; the corpus's chain has a specific proposed origin, not a timeless universal wisdom",
       "Validation of esoteric systems' own metaphysics; each lineage's self-understanding is preserved in its own voice",
       "Initiatory or practical content; the record concerns transmission, not practice",
-      "Secret-history causation claims (lineages steering events), which the corpus does not make"
+      "Secret-history causation claims (lineages steering events), which the corpus does not make",
+      "Any claim that the messages recommend inherited teaching as such; ETTMTTP-2:28 speaks against it, and prose that uses this record says so"
     ]
   },
   "source_references": [
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "TBWTT-5:51-54 (the Kabbalah ranking; the traditions testifying) — the canon's pointers the chain reading builds from",
+      "locator": "TBWTT-5:51-54 (the Kabbalah ranking; the traditions testifying); 4:93 (the biblical and Gospel writings meant to keep the trace of the creators' work) — the canon's pointers the chain reading builds from",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
+    },
+    {
+      "source_id": "extraterrestrials-took-me-to-their-planet",
+      "locator": "ETTMTTP-2:28 (against building the present on the past), a passage that speaks against inherited teaching",
+      "role": "canonical_basis",
+      "access": "project_digitization"
+    },
+    {
+      "source_id": "lets-welcome-the-extraterrestrials",
+      "locator": "LWTE-2:29 (the religions 'designed to keep traces of their work on Earth'), as Raël reports it",
+      "role": "canonical_basis",
+      "access": "project_digitization"
     },
     {
       "source_id": "the-kabbalah-law-and-mysticism-in-the-jewish-tradition",
@@ -68,5 +81,5 @@
   "public_derivatives": [
     "wheelofheaven/data-content:wiki/the-tradition.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

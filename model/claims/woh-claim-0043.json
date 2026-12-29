@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0043",
   "title": "The emblem as infinity symbol",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lifecycle": "accepted",
   "statement": "Per the canon, the emblem seen on the craft — the swastika within the Star of David — signifies infinity: the hexagram as 'as it is above, so it is below' (space) and the swastika as the cycle, infinity in time; the corpus records the reading together with the symbols' documented deep histories (the swastika's twelve-millennia cross-cultural distribution; the hexagram's own history), and with the modern catastrophe of the swastika's Nazi appropriation registered plainly as the reception context any use of the symbol now carries.",
   "claim_kind": "interpretation",
@@ -29,15 +29,21 @@
   "source_references": [
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "TBWTT-3:288 (the emblem: 'as it is above, so it is below'); TBWTT-3:305 (the swastika as infinity in time, 'the most ancient symbol')",
+      "locator": "TBWTT-3:288 (the emblem: 'as it is above, so it is below', and the swastika at its center)",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
     },
     {
       "source_id": "extraterrestrials-took-me-to-their-planet",
-      "locator": "ETTMTTP-2:24 (the cycle sign in numerous ancient writings)",
+      "locator": "ETTMTTP-2:24 (the cycle sign in numerous ancient writings); 2:34-35 (the infinite in time and in the levels of life, the two parts of the emblem)",
       "role": "canonical_basis",
+      "access": "project_digitization"
+    },
+    {
+      "source_id": "the-book-which-tells-the-truth",
+      "locator": "TBWTT-3:305 (an editor's note printed in the book, not dictated: the swastika as infinity in time, 'the most ancient symbol')",
+      "role": "primary_text",
       "access": "project_digitization"
     },
     {
@@ -73,5 +79,5 @@
     "wheelofheaven/data-content:wiki/star-of-david.md",
     "wheelofheaven/data-content:wiki/swastika.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

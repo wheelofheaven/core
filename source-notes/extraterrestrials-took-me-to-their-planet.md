@@ -17,7 +17,7 @@ Access: passages listed below.
 
 ## Source type and purpose
 
-Second Raëlian Message (1975/76): Raël's autobiographical account of his life before 1973, the publication of the first book, and the report of the 7 October 1975 contact. Yahweh's speech in chapter 2 is dictated Message. Chapter 3, "The Keys", is dictated Message through Raël (ADR 0024; `ETTMTTP-2:132`, `3:259`). Chapter 1 and the narrated parts of chapter 2 are Raël's narration; biographical content is self-report.
+Second Raëlian Message (1975/76): Raël's autobiographical account of his life before 1973, the publication of the first book, and the report of the 7 October 1975 contact. Yahweh's speech in chapter 2 is dictated Message. Chapter 3, "The Keys", is dictated Message through Raël (ADR 0024; `ETTMTTP-2:132`, `3:259`), except its last three paragraphs, `3:264–266` (an address and the dates of gatherings), which are his own words. Chapter 1 and the narrated parts of chapter 2 are Raël's narration; biographical content is self-report.
 
 ## Reported content and locators
 

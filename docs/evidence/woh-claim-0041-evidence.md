@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The Four Levels"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.1.1
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0041
 ---
 
@@ -15,7 +15,7 @@ The third normative record, is/ought policed.
 
 | Element | Locator | Grade |
 | --- | --- | --- |
-| The four levels (infinity, the Elohim, society, self) with love constant | TBWTT and ETTMTTP ethical material | Canon-explicit |
+| The four levels (infinity, the Elohim, society, self) with love constant | ETTMTTP-3:4–9, 3:19, 3:110–111 | Canon-explicit; not in the first book; Raël's own answer at LWTE-1:105–108 |
 
 ## The policed transition
 

@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: Paradism"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0033
 ---
 
@@ -16,7 +16,7 @@ policing as `woh-claim-0032`.
 
 | Element | Locator | Grade |
 | --- | --- | --- |
-| Full automation of necessary labor; abolition of money and wage-work; the freed life | ETTMTTP, the home-world economy witnessed; TBWTT's automation-and-liberation material | Canon-explicit |
+| Full automation of necessary labor; abolition of money and wage-work; the freed life | Home planet: TBWTT-7:39–46. For the Earth: ETTMTTP-2:37–38, 3:94–100, 3:162 | Canon-explicit; the first book's own commandments keep money |
 | "Paradism" as term | The movement's later systematization | Vocabulary history, kept distinct from the content |
 
 ## The reception layer

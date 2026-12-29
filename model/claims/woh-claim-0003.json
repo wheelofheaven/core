@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0003",
   "title": "Precessional world-age chronology",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "lifecycle": "accepted",
-  "statement": "Wheel of Heaven organizes long-range history as a Great Year of twelve world ages of 2,160 years each, an idealization of the astronomical precession cycle. The Age of Aquarius spans 1946-4106 CE, opening in the year the canon counts as the first of the new era; the cycle opens with the Age of Capricorn about 21,810 BCE. The earlier boundaries keep their rounded values, so the Age of Pisces (210 BCE-1946 CE) lasts 2,156 years.",
+  "statement": "Wheel of Heaven organizes long-range history as a Great Year of twelve world ages of 2,160 years each, an idealization of the astronomical precession cycle. The Age of Aquarius spans 1946-4106 CE, opening in the year the canon counts as the first of the new era; the cycle opens with the Age of Capricorn about 21,810 BCE. The earlier boundaries keep their rounded values, so the Age of Pisces (210 BCE-1946 CE) lasts about 2,155 years; there is no year zero.",
   "claim_kind": "model",
   "framework_relation": "foundational",
   "evidence_status": [
@@ -119,5 +119,5 @@
     "wheelofheaven/data-content:wiki/chronology.md",
     "wheelofheaven/data-content:datasets/world-ages.md"
   ],
-  "last_reviewed": "2026-12-23"
+  "last_reviewed": "2026-12-29"
 }

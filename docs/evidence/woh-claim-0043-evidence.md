@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The emblem as infinity symbol"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.1.1
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0043
 ---
 
@@ -16,7 +16,8 @@ Serves [`woh-claim-0043`](../framework/emblem-infinity-symbol.md).
 | Element | Locator | Grade |
 | --- | --- | --- |
 | The hexagram: 'as it is above, so it is below' (space) | TBWTT-3:288 | Canon-explicit |
-| The swastika: the cycle, infinity in time, 'the most ancient symbol' | TBWTT-3:305; ETTMTTP-2:24 | Canon-explicit |
+| The swastika: the cycle, infinity in time | TBWTT-3:288; ETTMTTP-2:24, 2:34–35 | Canon-explicit |
+| The swastika as 'the most ancient symbol' | TBWTT-3:305 | An editor's note printed in the book; not dictated |
 
 ## Distribution layer (documented; never evidence)
 

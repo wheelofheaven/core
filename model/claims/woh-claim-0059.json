@@ -69,7 +69,10 @@
   "controlling_document": "../../docs/framework/creation-week-ages.md",
   "public_derivatives": [
     "wheelofheaven/data-content:timeline/age-of-capricorn.md",
-    "wheelofheaven/data-content:timeline/age-of-sagittarius.md"
+    "wheelofheaven/data-content:timeline/age-of-sagittarius.md",
+    "wheelofheaven/data-content:wiki/genesis-toolbox.md",
+    "wheelofheaven/data-content:wiki/genesis.md",
+    "wheelofheaven/data-content:wiki/terraforming.md"
   ],
   "last_reviewed": "2026-08-16"
 }

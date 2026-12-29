@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0037",
   "title": "Jesus as alliance project",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "Per the canon, Jesus of Nazareth was a deliberate alliance project: a son of Yahweh and a human mother, prepared and accompanied for the mission of spreading the creators' message in the register his era could carry, his healings read as applications of advanced medicine, and his post-mortem appearances read through the recreation mechanism of woh-claim-0029; the corpus records this as the framework's account of the figure, alongside and distinct from the historical-critical account of the first-century preacher.",
+  "statement": "Per the canon, Jesus of Nazareth was a deliberate alliance project: a son of one of the Elohim and a human mother (Raël's account in the third book names Yahweh as the father), prepared and accompanied for the mission of spreading the creators' message in the register his era could carry, his healings read as applications of advanced medicine, and his post-mortem appearances read through the recreation mechanism of woh-claim-0029; the corpus records this as the framework's account of the figure, alongside and distinct from the historical-critical account of the first-century preacher.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -29,7 +29,7 @@
   "source_references": [
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "The Jesus material of the messages: paternity, mission, healings, resurrection re-description, and the return-era role",
+      "locator": "TBWTT chapter 4: 4:3 (the child of a woman and 'one of their own'), 4:93 (why Jesus must die), and the healings, the resurrection and the return-era role in the same chapter",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
@@ -37,6 +37,12 @@
     {
       "source_id": "extraterrestrials-took-me-to-their-planet",
       "locator": "The second message's account of the figure among the recreated",
+      "role": "canonical_basis",
+      "access": "project_digitization"
+    },
+    {
+      "source_id": "lets-welcome-the-extraterrestrials",
+      "locator": "LWTE-2:87 (Yahweh to Raël: 'Your real father is also the father of Jesus'), as Raël reports it",
       "role": "canonical_basis",
       "access": "project_digitization"
     },
@@ -71,5 +77,5 @@
   "public_derivatives": [
     "wheelofheaven/data-content:wiki/jesus.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

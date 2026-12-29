@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0033",
   "title": "Paradism as the canon's proposed economy",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The canon proposes a post-scarcity, fully automated, moneyless society — later systematized in the movement's vocabulary as paradism — modeled on the Elohim's own home-world economy, in which machines perform necessary labor and human beings are freed for thought, creation, and fulfillment; this record carries the proposal as the canon's explicit normative content, with the incentive, transition, and feasibility objections carried at full strength.",
+  "statement": "The canon describes a society without money on the Elohim's home planet, in which robots do the work and people do what they like (TBWTT-7:39-46), and proposes for the Earth the end of compulsory work (ETTMTTP-2:37-38) and, in 'The Keys', of money (3:96, 3:162) — later systematized in the movement's vocabulary as paradism; this record carries the proposal as the canon's explicit normative content, with the incentive, transition, and feasibility objections carried at full strength.",
   "claim_kind": "normative_recommendation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -15,7 +15,7 @@
   "public_label": "framework",
   "scope": {
     "includes": [
-      "The proposal as the canon states it: full automation of necessary labor, abolition of money and wage-work, the home-world economy as the model witnessed in the second message",
+      "The proposal as the canon states it: machines and biological robots to take over necessary labor, no man working for another's wage, money provisional and then abolished; the home-world economy as described in the first book",
       "Its position in the framework: the socio-economic form of the anticipated Golden Age, within the period claims (woh-claim-0015)",
       "The vocabulary note: 'paradism' as the movement's later systematization of canon-stated content — the term's history kept distinct from the proposal's",
       "The reception layer: incentive, transition-path, and automation-feasibility objections, and the family relationship to terrestrial post-scarcity thought, preserved without flattening"
@@ -30,13 +30,13 @@
   "source_references": [
     {
       "source_id": "extraterrestrials-took-me-to-their-planet",
-      "locator": "The home-world economy account: automated labor, absence of money, the freed life witnessed",
+      "locator": "ETTMTTP-2:37-38 (machines can do all the work; no one to work for a wage); 3:94-100 (paid work as a provisional rule until robots do the chores); 3:162 (a world currency while waiting to suppress money)",
       "role": "canonical_basis",
       "access": "project_digitization"
     },
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "The first message's automation-and-liberation material within the New Commandments frame",
+      "locator": "TBWTT-7:39-46 (the home planet: robots for everything, no money, work by choice). Chapter 6, 'The New Commandments', keeps money",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
@@ -77,5 +77,5 @@
     "wheelofheaven/data-content:wiki/new-commandments.md",
     "wheelofheaven/data-content:wiki/golden-age.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

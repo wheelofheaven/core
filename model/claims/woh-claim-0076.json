@@ -3,7 +3,7 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0076",
   "title": "Israel as the creators' chosen and descended people",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "lifecycle": "accepted",
   "statement": "Per the canon, the people of Israel were the humans made by the creator team whose laboratory lay in the land now called Israel; at a competition among the creator teams they were judged the most successful terrestrial type 'in intelligence and genius', which the canon gives as the origin of Israel's chosen-people self-understanding; through the unions of the sons of Elohim with the daughters of men that population became the Jewish people, whom the canon calls the creators' 'direct descendants on Earth' — the canon reconciling its two statements tentatively ('peut-être'), in Raël's commentary voice answering a reader's question (LWTE-1:17-18); and the canon narrates Israel's history as a tutelage and its keeping of the biblical record as custodianship of the message. The corpus records this as canon-explicit and mainstream-unendorsed.",
   "claim_kind": "interpretation",
@@ -23,6 +23,7 @@
       "The scope convention: the historical ʿIvrim ('Hebrews') are treated in public prose as incidental, cited history; the canon itself speaks of 'le peuple d'Israël', 'les Juifs', and 'le peuple élu', and this record asserts nothing about the ʿIvrim beyond the canon's own Israel line"
     ],
     "excludes": [
+      "Any use of the 1997 message's words on 'the real Jews' against Jews or as a ruling on who is a Jew; the corpus reads them as a statement about a task that has changed hands, and leaves the question who is a Jew to Jews",
       "Any population-genetic claim; no genetic evidence is asserted, and 'genetic descendants' is not the canon's wording",
       "Any biological-superiority or individual-worth claim; 'race' (TBWTT-2:43; LWTE-1:18) is the canon's 1970s wording, not a corpus category, and the election clause is recorded as the canon's account of a self-understanding, not as a ranking the corpus endorses",
       "Identity between the canon's 'people of Israel' and the historical ʿIvrim, the habiru/ʿapiru, or any archaeological population, beyond what the canon states",
@@ -52,6 +53,12 @@
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/lets-welcome-the-extraterrestrials.md"
+    },
+    {
+      "source_id": "intelligent-design-message-from-the-designers",
+      "locator": "Message of December 13, 1997, pp. 358-360 (the title of chosen people given to those who recognize the Elohim), under this record's limits",
+      "role": "canonical_basis",
+      "access": "excerpt"
     },
     {
       "source_id": "genesis",
@@ -138,5 +145,5 @@
     "wheelofheaven/data-content:wiki/hebrew.md",
     "wheelofheaven/data-content:wiki/hebrews.md"
   ],
-  "last_reviewed": "2026-11-08"
+  "last_reviewed": "2026-12-29"
 }

@@ -1,8 +1,8 @@
 ---
 title: Babel as the pardon expedition and its dispersal
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-15
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0017
 ---
 
@@ -13,10 +13,10 @@ claim_id: woh-claim-0017
 The Tower of Babel episode (Genesis 11:1–9) is read, per the canon, as a
 post-flood recovery project: the Eden-lineage survivors, working with the
 exiled creator faction, rebuilt a technological civilization and built a
-craft to carry a human delegation toward the home world — on the corpus's
-reading, to seek the Council's pardon rather than to defy it — and the
-Council's intervention dispersed the project, preserved in the narrative
-as the confusion of tongues and the scattering.
+craft to carry a human delegation toward the home world, to obtain its
+forgiveness. The intervention of the people of that planet dispersed the
+project, preserved in the narrative as the confusion of tongues and the
+scattering.
 
 An `interpretation` with framework relation `derived` and public label
 `framework`.
@@ -30,14 +30,15 @@ Distilled at founder direction from `wiki/babel.md` (page label
 ## Two layers inside one record
 
 1. **The event reading (canon-explicit):** the craft, the joint
-   human-and-exile project, the intervention, the dispersal — TBWTT
-   chapters 2–3.
-2. **The motive reading (inferred, labelled):** the expedition as
-   peace-seeking — a pardon delegation — rather than defiance. The
-   compressed Genesis narrative does not state the motive; the corpus's
-   reading goes beyond it and says so. This is the corpus's canonical
-   example of an `inferred` step riding inside a `framework` record, and
-   the record keeps the two grades visible.
+   human-and-exile project, the intervention, the dispersal —
+   `TBWTT-2:72–76`.
+2. **The motive (canon-explicit, absent from Genesis):** the exiled
+   creators wanted men to go to the home planet "in order to obtain their
+   forgiveness" (`TBWTT-2:72`). The compressed Genesis narrative gives a
+   different motive, "let us make us a name", and says nothing of this one.
+   Version 0.1.0 graded the motive as the corpus's inference; the first
+   book states it. The passage names no council, only "the people of the
+   planet" (`2:74`).
 
 The memory mapping ("one language" as the project's unity; the confusion
 as administrative dispersal) operates at the transformed-memory level with

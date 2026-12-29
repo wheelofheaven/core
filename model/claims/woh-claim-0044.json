@@ -3,9 +3,9 @@
   "schema_version": "0.1.0",
   "id": "woh-claim-0044",
   "title": "The Doubled Signature",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The Doubled Signature is the corpus's hermeneutic principle, extending Hamlet's Mill: each precessional age encodes its astronomical signature in iconographic and religious form doubly — in the age's own zodiacal emblem and in a paired counter-form — so that age-attribution of religious iconography can be cross-checked rather than free-associated; the principle is an interpretive instrument at speculative grade, whose value is the constraint it imposes on the corpus's own age-readings.",
+  "statement": "The Doubled Signature is the corpus's hermeneutic principle, building on the pairing of opposite signs in Max Heindel (1918) and Jean Sendy (1970, 'la règle des signes opposés'): each precessional age encodes its astronomical signature in iconographic and religious form doubly — in the age's own zodiacal emblem and in a paired counter-form — so that age-attribution of religious iconography can be cross-checked rather than free-associated; the principle is an interpretive instrument at speculative grade, whose value is the constraint it imposes on the corpus's own age-readings.",
   "claim_kind": "interpretation",
   "framework_relation": "comparative",
   "evidence_status": [
@@ -16,7 +16,7 @@
   "scope": {
     "includes": [
       "The principle as the corpus states it: dual encoding per age, providing a two-witness check on iconographic age-attribution",
-      "Its lineage: an extension of the Hamlet's Mill encoding thesis (woh-claim-0014), reserved by that record and minted here from its own entry",
+      "Its lineage: the astrologer Max Heindel paired each age with its opposite sign in 1918, and Jean Sendy made the pairing a rule in 1970; Hamlet's Mill supplies the wider thesis that myth encodes the sky (woh-claim-0014) and states no rule of pairs",
       "Its instrumental function: a constraint on the corpus's readings — an attribution that cannot show both signatures is weakened by the corpus's own rule",
       "The Mithraic tauroctony as the corpus's exhibit case for a doubled age-icon, at the entry's stated strength"
     ],
@@ -30,9 +30,21 @@
   "source_references": [
     {
       "source_id": "hamlets-mill",
-      "locator": "The encoding thesis this principle extends (metadata_only; the wantlist's standing item)",
+      "locator": "The wider encoding thesis the principle sits within; the book states no rule of pairs (metadata_only; the wantlist's standing item)",
       "role": "comparative",
       "access": "metadata_only"
+    },
+    {
+      "source_id": "the-message-of-the-stars-the-theosophical-rosicrucian-formalization-of-the-relig",
+      "locator": "pp. 12, 25-28 (each age paired with the opposite sign)",
+      "role": "comparative",
+      "access": "excerpt"
+    },
+    {
+      "source_id": "sendy-ere-du-verseau",
+      "locator": "The rule of opposite signs, 'la règle des signes opposés' (1970)",
+      "role": "comparative",
+      "access": "excerpt"
     },
     {
       "source_id": "the-book-which-tells-the-truth",
@@ -53,18 +65,18 @@
     },
     {
       "id": "alt-0044-inherited-method-failure",
-      "statement": "The principle inherits Hamlet's Mill's method problems; doubling an unsound attribution procedure does not sound it."
+      "statement": "The principle inherits the method problems of its astrological source and of Hamlet's Mill; doubling an unsound attribution procedure does not sound it."
     }
   ],
   "revision_triggers": [
     "Claim woh-claim-0003 or woh-claim-0014 is revised or retired.",
     "The per-age pairings are not fixed in advance in corpus practice, vindicating the flexibility objection.",
-    "Inspection of Hamlet's Mill changes what the extension actually extends."
+    "An earlier source for the rule of opposite signs than Heindel (1918) is found."
   ],
   "controlling_document": "../../docs/framework/doubled-signature.md",
   "public_derivatives": [
     "wheelofheaven/data-content:wiki/doubled-signature.md",
     "wheelofheaven/data-content:wiki/tauroctony.md"
   ],
-  "last_reviewed": "2026-08-16"
+  "last_reviewed": "2026-12-29"
 }

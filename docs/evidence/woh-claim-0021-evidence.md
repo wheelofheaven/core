@@ -1,8 +1,8 @@
 ---
 title: "Evidence map: The Kabbalah ranking and its anchor"
 status: draft
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0021
 ---
 
@@ -30,7 +30,7 @@ Serves [`woh-claim-0021`](../framework/kabbalah-shiur-qomah-anchor.md).
 | --- | --- |
 | Attestation → tradition-engagement over popularization | The commonplace-figures alternative survives the verification |
 | Measurements → data | The tradition's own function (liturgical-mystical; Maimonidean rejection in reception) is preserved against any data-reading |
-| Parasangs → light-seconds | The gloss is the article's development, `inferred`, with the units-retrofit objection carried |
+| Parasangs → light-seconds | The gloss is the first book's own (TBWTT-5:52); the article works it out at `inferred`, with the units-retrofit objection carried |
 
 ## Dependency summary
 

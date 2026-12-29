@@ -1,8 +1,8 @@
 ---
 title: The Embassy as the Third Temple
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-15
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0016
 ---
 
@@ -12,11 +12,11 @@ claim_id: woh-claim-0016
 
 The canon directs the construction of an embassy — a designated structure
 on land granted extraterritorial status — to receive the official arrival
-and host the inaugural meetings, with specifications from the 1973 contact
-elaborated later, a stated first preference for Israel near Jerusalem, and
-an explicit identification of the embassy with the Third Temple of Jewish
-expectation. The corpus records that identification as canon-explicit and
-mainstream-unendorsed.
+and host the inaugural meetings, with specifications from the 1973 contact,
+a request for a site near Jerusalem added in 1975 and opened to every
+nation in 1997. The identification of the embassy with the Third Temple of
+Jewish expectation is Raël's (2005) and the corpus's. The messages do not
+make it: the words "third temple" stand in none of the three books.
 
 An `interpretation` with framework relation `derived` and public label
 `framework`.
@@ -29,13 +29,13 @@ condition set, so this record depends on that one.
 
 ## The comparative discipline the identification requires
 
-The Third Temple identification maps the canon's structure onto a Jewish
+The Third Temple identification maps the embassy onto a Jewish
 expectation that is its own living tradition with its own irreducible
 content — halakhic, liturgical, eschatological — which the identification
 does not exhaust and must not be presented as exhausting. The scope
-excludes supersession outright: the mapping tells the reader what the
-*canon* claims, and the temple-appropriation objection (that the mapping
-tells us about the canon rather than about the expectation) is carried as
+excludes supersession outright: the mapping tells the reader what Raël and
+the *corpus* claim, and the temple-appropriation objection (that the mapping
+tells us about its makers rather than about the expectation) is carried as
 a standing alternative, not softened.
 
 Also excluded: treating host-country decisions as validation or

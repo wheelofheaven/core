@@ -1,8 +1,8 @@
 ---
 title: The contact reports as the canon's provenance
 status: accepted
-version: 0.1.0
-last_reviewed: 2026-08-16
+version: 0.2.0
+last_reviewed: 2026-12-29
 claim_id: woh-claim-0020
 ---
 
@@ -10,9 +10,11 @@ claim_id: woh-claim-0020
 
 ## Exact proposition
 
-The canon originates in two reported contact events — December 13, 1973
+The three books originate in two reported contact events — December 13, 1973
 at Puy-de-Lassolas, producing *The Book Which Tells the Truth*, and
 October 7, 1975, producing *Extra-Terrestrials Took Me to Their Planet*.
+Two later messages, dated March 14, 1978 and December 13, 1997, rest on
+separate reports (ADR 0024).
 The reports, as publication history and movement founding, are documented
 fact; everything the framework builds stands on these reports **as
 reports**.

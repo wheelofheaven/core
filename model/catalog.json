@@ -27,7 +27,7 @@
     {
       "id": "woh-claim-0003",
       "title": "Precessional world-age chronology",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "lifecycle": "accepted",
       "claim_kind": "model",
       "framework_relation": "foundational",
@@ -157,7 +157,7 @@
     {
       "id": "woh-claim-0016",
       "title": "The Embassy as the Third Temple",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -167,7 +167,7 @@
     {
       "id": "woh-claim-0017",
       "title": "Babel as the pardon expedition and its dispersal",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -187,7 +187,7 @@
     {
       "id": "woh-claim-0019",
       "title": "The antediluvian civilization",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -197,7 +197,7 @@
     {
       "id": "woh-claim-0020",
       "title": "The contact reports as the canon's provenance",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "source_report",
       "framework_relation": "contextual",
@@ -207,7 +207,7 @@
     {
       "id": "woh-claim-0021",
       "title": "The Kabbalah ranking and its Shi'ur Qomah anchor",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "comparative",
@@ -257,7 +257,7 @@
     {
       "id": "woh-claim-0026",
       "title": "The Year One unsealing reading",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -297,7 +297,7 @@
     {
       "id": "woh-claim-0030",
       "title": "The created creators",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -327,7 +327,7 @@
     {
       "id": "woh-claim-0033",
       "title": "Paradism as the canon's proposed economy",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "normative_recommendation",
       "framework_relation": "derived",
@@ -347,7 +347,7 @@
     {
       "id": "woh-claim-0035",
       "title": "The canon as serial dictation",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "contextual",
@@ -367,7 +367,7 @@
     {
       "id": "woh-claim-0037",
       "title": "Jesus as alliance project",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -407,7 +407,7 @@
     {
       "id": "woh-claim-0041",
       "title": "The Four Levels as the canon's weighing rule",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "lifecycle": "accepted",
       "claim_kind": "normative_recommendation",
       "framework_relation": "derived",
@@ -417,7 +417,7 @@
     {
       "id": "woh-claim-0042",
       "title": "The literalist convergence",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "contextual",
@@ -427,7 +427,7 @@
     {
       "id": "woh-claim-0043",
       "title": "The emblem as infinity symbol",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -437,7 +437,7 @@
     {
       "id": "woh-claim-0044",
       "title": "The Doubled Signature",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "comparative",
@@ -447,7 +447,7 @@
     {
       "id": "woh-claim-0045",
       "title": "The Alliance as covenant-born body",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -457,7 +457,7 @@
     {
       "id": "woh-claim-0046",
       "title": "The Tradition as preserved knowledge chain",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -467,7 +467,7 @@
     {
       "id": "woh-claim-0047",
       "title": "Cosmic competition among created humanities",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -547,7 +547,7 @@
     {
       "id": "woh-claim-0055",
       "title": "The post-scarcity lineage convergence",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "contextual",
@@ -567,7 +567,7 @@
     {
       "id": "woh-claim-0057",
       "title": "The UAP-era reception posture",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "contextual",
@@ -617,7 +617,7 @@
     {
       "id": "woh-claim-0062",
       "title": "The Sodom strike",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -637,7 +637,7 @@
     {
       "id": "woh-claim-0064",
       "title": "The neo-euhemerist method",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "contextual",
@@ -657,7 +657,7 @@
     {
       "id": "woh-claim-0066",
       "title": "The canon's quotation layer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "empirical_observation",
       "framework_relation": "contextual",
@@ -707,7 +707,7 @@
     {
       "id": "woh-claim-0071",
       "title": "Continental breakup at the Flood",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
@@ -737,7 +737,7 @@
     {
       "id": "woh-claim-0074",
       "title": "The canon's biochemical layer",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "source_report",
       "framework_relation": "contextual",
@@ -757,7 +757,7 @@
     {
       "id": "woh-claim-0076",
       "title": "Israel as the creators' chosen and descended people",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "lifecycle": "accepted",
       "claim_kind": "interpretation",
       "framework_relation": "derived",
