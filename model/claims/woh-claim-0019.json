@@ -5,7 +5,7 @@
   "title": "The antediluvian civilization",
   "version": "0.2.0",
   "lifecycle": "accepted",
-  "statement": "The span between the creation and the Flood — the Age of Leo through the Age of Cancer on the corpus's compressed chronology, from the threshold of the Age of Leo (about 11,375 BCE by the count in the third book; the age opens in 11,010 BCE) to 6,690 BCE — held a developing human civilization in contact with the exiled creator faction, whose technological development and hybrid lineages are what the Flood decision of woh-claim-0010 was taken against; the biblical genealogies and parallel traditions preserve this span as the antediluvian age.",
+  "statement": "The span between the creation and the Flood — the Age of Leo through the Age of Cancer on the corpus's compressed chronology, from the threshold of the Age of Leo (about 11,375 BCE by the corpus's own sum from the 666 generations of LWTE-2:208-209; the age opens in 11,010 BCE) to 6,690 BCE — held a developing human civilization in contact with the exiled creator faction, whose technological development and hybrid lineages are what the Flood decision of woh-claim-0010 was taken against; the biblical genealogies and parallel traditions preserve this span as the antediluvian age.",
   "claim_kind": "interpretation",
   "framework_relation": "derived",
   "evidence_status": [
@@ -18,7 +18,7 @@
       "The span and its dating against the precessional chronology (woh-claim-0003), on the corpus's compressed timeline",
       "The canonical content: a human population in contact with the exiled faction, the unions and their offspring (woh-claim-0012), and the development the Council judged dangerous",
       "The memory layer: the Genesis 5 genealogies, the long lifespans read as the canon reads them, and the parallel antediluvian traditions (the Sumerian king list's antediluvian section above all) as transformed memory of the span",
-      "The corpus's use of 'Adamites' for the people of Eden, one of the seven human races the creators made, and for their descendants; the word has a racist use (Christian Identity and its forerunners), and pages that use it say so and keep the two apart"
+      "The corpus's use of 'Adamites' for the people of Eden, one of the seven human races the corpus supposes, and for their descendants; the word has a racist use (Christian Identity and its forerunners), and pages that use it say so and keep the two apart"
     ],
     "excludes": [
       "Archaeological claims about lost antediluvian material culture; the corpus asserts memory in texts, not strata",
@@ -35,6 +35,13 @@
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
+    },
+    {
+      "source_id": "lets-welcome-the-extraterrestrials",
+      "locator": "LWTE-2:208-209 (666 generations of 20 years up to 1945; no BCE date is given there)",
+      "role": "primary_text",
+      "access": "project_digitization",
+      "note": "../../source-notes/lets-welcome-the-extraterrestrials.md"
     },
     {
       "source_id": "genesis",

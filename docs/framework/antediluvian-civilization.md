@@ -11,8 +11,8 @@ claim_id: woh-claim-0019
 ## Exact proposition
 
 The span between the creation and the Flood — Age of Leo through Age of
-Cancer on the corpus's compressed chronology, from about 11,375 BCE (by the
-third book's count, at the threshold of the Age of Leo, which opens in
+Cancer on the corpus's compressed chronology, from about 11,375 BCE (by the corpus's own
+sum from the third book's 666 generations, at the threshold of the Age of Leo, which opens in
 11,010 BCE) to 6,690 BCE — held a
 developing human civilization in contact with the exiled creator faction;
 its development and hybrid lineages are what the Flood decision was taken
@@ -39,8 +39,8 @@ list's antediluvian section is read as parallel transformed memory, with
 the literary-convention alternative preserved. Named-patriarch
 identifications are excluded.
 
-The corpus calls the people of Eden, one of the seven human races the
-creators made, and their descendants *Adamites*. The word also has a racist
+The corpus calls the people of Eden, one of the seven human races the corpus
+supposes, and their descendants *Adamites*. The word also has a racist
 use, in Christian Identity and its forerunners. Pages that use it say so,
 keep the two apart, and rank no people by descent.
 

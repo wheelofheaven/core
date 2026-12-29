@@ -28,7 +28,7 @@ stayed outside both decisions.
   the chapter speaks of the Elohim mostly in the third person.
 - **Two later texts**, dated March 14, 1978 and December 13, 1997, printed
   as messages of the Elohim in the one-volume edition of 2005
-  (*Intelligent Design: Message from the Designers*, pp. 357–360).
+  (*Intelligent Design: Message from the Designers*, pp. 357–361).
 
 The question came up again in the encyclopedia pass of December 2026, and
 the founder ruled on 2026-12-29.

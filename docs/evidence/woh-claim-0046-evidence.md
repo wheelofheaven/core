@@ -14,7 +14,8 @@ Serves [`woh-claim-0046`](../framework/tradition-knowledge-chain.md).
 | Layer | Basis | Grade |
 | --- | --- | --- |
 | The canon's pointers | TBWTT-5:51–54 (the Kabbalah ranking; traditions testifying) | Canon-explicit anchors, carried by 0021/0027 |
-| Writings meant to keep a trace | TBWTT-4:93; LWTE-2:29 (as Raël reports it) | Canon-explicit |
+| Writings meant to keep a trace | TBWTT-4:93 | Canon-explicit |
+| Religions designed to keep traces of the creators' work | LWTE-2:29 | Raël's narration, not canon |
 | A passage against living by the past | ETTMTTP-2:28 | Canon-explicit; stands against the construct |
 | The Kabbalistic chain itself | Scholem-tradition scholarship (metadata_only) | The one lineage with a documented transmission self-understanding |
 | The single cross-cultural continuum | — | **Corpus construct**, disclosed; lineages understand themselves separately |

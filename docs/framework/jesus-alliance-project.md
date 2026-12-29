@@ -11,8 +11,8 @@ claim_id: woh-claim-0037
 ## Exact proposition
 
 Per the canon, Jesus was a deliberate alliance project: a son of one of
-the Elohim and a human mother (Raël's account in the third book names
-Yahweh as the father, `LWTE-2:87`), prepared and accompanied for the mission of carrying
+the Elohim and a human mother (in the third book Yahweh himself says that
+he is the father, `LWTE-2:87`), prepared and accompanied for the mission of carrying
 the creators' message in the register his era could bear — healings read
 as advanced medicine, the resurrection read through the recreation
 mechanism (`woh-claim-0029`), and a role announced for the return era.

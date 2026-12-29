@@ -48,10 +48,17 @@
     },
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "The canon's cycle symbolism the corpus's age-readings sit within (TBWTT-3:305 family)",
+      "locator": "The canon's cycle symbolism the corpus's age-readings sit within (TBWTT-3:288)",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
+    },
+    {
+      "source_id": "extraterrestrials-took-me-to-their-planet",
+      "locator": "ETTMTTP-2:24, 2:34-35 (the cycle and the emblem)",
+      "role": "canonical_basis",
+      "access": "project_digitization",
+      "note": "../../source-notes/extraterrestrials-took-me-to-their-planet.md"
     }
   ],
   "dependencies": [

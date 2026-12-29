@@ -19,9 +19,9 @@ tradition, so their agreement counts as one source, not three.
 | Israel team's laboratory; the man created there the most intelligent | TBWTT-2:28 | Canon-explicit (the Eden layer is woh-claim-0018's) |
 | Election by the creators' scientific jury; origin of "peuple élu" | TBWTT-2:43 | Canon-explicit |
 | Jews as direct descendants through the Genesis 6 unions | ETTMTTP-2:104, 2:123 | Canon-explicit |
-| Reader's contradiction question; harmonization with « peut-être » | LWTE-1:17–18 | Canon-explicit; **tentative; Raël's commentary voice** (his answer to a reader) |
+| Reader's contradiction question; harmonization with « peut-être » | LWTE-1:17–18 | **Raël's commentary, not canon**; tentative (his answer to a reader) |
 | Message entrusted and kept | TBWTT-4:35; ETTMTTP-2:124 | Canon-explicit |
-| The title given to those who recognize the Elohim | Message of December 13, 1997 (2005 edition, pp. 358–360) | Canon-explicit; under the record's limits, never against Jews |
+| The title of chosen people given to the Raëlians; "the real Jews" said of those who recognize the Elohim as their creators | Message of December 13, 1997 (2005 edition, pp. 358–361) | Canon-explicit; under the record's limits, never against Jews |
 | Bible preserved as testimony | TBWTT-5:25, 5:31 | Canon-explicit |
 | Liberation, dispersion, return | TBWTT-3:9–10, 3:140–142, 3:225, 5:24–25 | Canon-explicit; Babel (2:72, 2:76) is woh-claim-0017's, the Persian and Greek emissaries (3:214) woh-claim-0006's |
 | Conditional State-of-Israel statements | ETTMTTP-2:104, 2:122–127 | **Excluded**; woh-claim-0015 and woh-claim-0016 |

@@ -16,7 +16,7 @@ Serves [`woh-claim-0019`](../framework/antediluvian-civilization.md).
 | Element | Locator | Grade |
 | --- | --- | --- |
 | The pre-Flood population, the exiled faction's involvement, the development preceding the decision | TBWTT ch. 2 | Canon-explicit |
-| The span's dating (about 11,375 to 6,690 BCE; the Age of Leo opens in 11,010 BCE) | The corpus's Model-C lattice under `woh-claim-0003` | Corpus chronology, not genealogical arithmetic |
+| The span's dating (about 11,375 to 6,690 BCE; the Age of Leo opens in 11,010 BCE) | The corpus's Model-C lattice under `woh-claim-0003`; the earlier date is the sum under `woh-claim-0050` | Corpus chronology, not genealogical arithmetic |
 
 ## Memory layer
 

@@ -16,7 +16,7 @@ and `contested`.
 | Element | Locator | Note |
 | --- | --- | --- |
 | The directive: reception structure on extraterritorial ground; the inaugural meetings | TBWTT-6:21–22 | Canon-explicit; no country is named |
-| The specification history: 1973, 1975, 1997 | TBWTT-6:21–22; ETTMTTP-2:104, 2:122; message of December 13, 1997 (2005 edition, pp. 358–360) | The staged history is itself part of the record |
+| The specification history: 1973, 1975, 1997 | TBWTT-6:21–22; ETTMTTP-2:104, 2:122; message of December 13, 1997 (2005 edition, pp. 358–361) | The staged history is itself part of the record |
 | The request to the State of Israel for a territory near Jerusalem; later opened to all nations | ETTMTTP-2:104, 2:122; message of 1997 | Recorded as a request, not a requirement in perpetuity |
 | The Third Temple identification | Raël, 2005 edition; the corpus | **Not in the messages**; the single most weight-bearing clause; see the discipline row below |
 

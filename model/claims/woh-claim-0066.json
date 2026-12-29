@@ -27,7 +27,7 @@
   "source_references": [
     {
       "source_id": "the-book-which-tells-the-truth",
-      "locator": "The biblical quotations throughout, carrying the Dhorme orthography (verified instance: 'Iahve fit pleuvoir...' at TBWTT-WOH 2:86); the encounter narrative's Bible in chapter 1, whose edition is not named",
+      "locator": "The biblical quotations throughout, carrying the Dhorme orthography (verified instance: 'Iahve fit pleuvoir...' at TBWTT-WOH 2:86); the encounter narrative's Bible (TBWTT-1:63, 2:1), whose edition is not named",
       "role": "canonical_basis",
       "access": "project_digitization",
       "note": "../../source-notes/the-book-which-tells-the-truth.md"
@@ -58,7 +58,8 @@
   "controlling_document": "../../docs/framework/canon-quotation-layer.md",
   "public_derivatives": [
     "wheelofheaven/data-content:articles/the-dragon-curve.md",
-    "wheelofheaven/data-content:wiki/dhorme-bible-translation.md"
+    "wheelofheaven/data-content:wiki/dhorme-bible-translation.md",
+    "wheelofheaven/data-content:wiki/list-of-exegetic-readings.md"
   ],
   "last_reviewed": "2026-12-29"
 }

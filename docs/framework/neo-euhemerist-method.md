@@ -14,8 +14,8 @@ The corpus's working method: myth's divine beings as garbled memory
 of real historical figures, extending Euhemerus's gods-as-kings by
 substituting a technologically advanced civilization for the kings —
 operationalized by Sendy's five reader-conditions (what the reader
-must have) and Biglino's procedure in three steps (what the reader must
-do), and extended beyond both by the precessional architecture and
+must have) and the corpus's three-step summary of
+Biglino's procedure (what the reader must do), and extended beyond both by the precessional architecture and
 the ongoing-alliance frame. The Elohim-civilization hypothesis
 (`woh-claim-0001`) is the method's output, not its premise.
 

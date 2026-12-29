@@ -28,8 +28,15 @@
   },
   "source_references": [
     {
+      "source_id": "the-book-which-tells-the-truth",
+      "locator": "TBWTT-7:39-46 (the home-world economy the proposals rest on; via woh-claim-0033)",
+      "role": "canonical_basis",
+      "access": "project_digitization",
+      "note": "../../source-notes/the-book-which-tells-the-truth.md"
+    },
+    {
       "source_id": "extraterrestrials-took-me-to-their-planet",
-      "locator": "The home-world economy the proposals rest on (via woh-claim-0033)",
+      "locator": "ETTMTTP-2:37-38, 3:94-100, 3:162 (the proposals for the Earth)",
       "role": "canonical_basis",
       "access": "project_digitization"
     },

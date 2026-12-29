@@ -17,8 +17,9 @@ terrestrial type "in intelligence and genius", which the canon gives as
 the origin of Israel's chosen-people self-understanding. Through the
 unions of the sons of Elohim with the daughters of men, that population
 became the Jewish people, whom the canon calls the creators' "direct
-descendants on Earth". The canon reconciles its two statements tentatively,
-in Raël's commentary voice answering a reader (LWTE-1:17–18). It also narrates Israel's history as a tutelage,
+descendants on Earth". Raël, answering a reader,
+reconciles the two statements tentatively (LWTE-1:17–18), which is his own view
+and not canon. The canon also narrates Israel's history as a tutelage,
 and Israel's keeping of the biblical record as custodianship of the
 message. The corpus records all of this as canon-explicit and
 mainstream-unendorsed.
@@ -50,8 +51,8 @@ stage for the `/wiki/hebrews/` entry.
   3:225 and 5:24–25 (return as a sign).
 
 - **The later message.** The message of December 13, 1997 (2005 edition,
-  pp. 358–360) gives the title of chosen people to those who recognize the
-  Elohim.
+  pp. 358–361) gives the title of chosen people to the Raëlians, and says
+  "the real Jews" of those who recognize the Elohim as their creators.
 
 ## Containment: what this record must never be used for
 
@@ -68,7 +69,7 @@ stage for the `/wiki/hebrews/` entry.
   canon's account of a self-understanding, not as a ranking the corpus
   endorses. The ethical objection (alt-0076-ethical) stands at full
   strength.
-- **No settled genealogy.** The canon's own « peut-être » is carried.
+- **No settled genealogy.** Raël's « peut-être » is carried; it is not canon.
   Prose must present the election and descent clauses as two canonical
   statements with a tentative harmonization, never as one fixed line.
 - **No identity beyond the canon.** The ʿIvrim ↔ "people of Israel"

@@ -19,9 +19,10 @@ read the scientific and critical alternatives against their sources.
 
 ## Exact proposition
 
-Per the canon, the single continent the Elohim raised from the seabed was
-broken by the home-planet strike the canon identifies as the Flood. The
-blasts sent its fragments "drifting outwards from the centre of the shock",
+The canon tells of a single continent that the Elohim raised from the seabed,
+of its pieces drifting apart, and of the home-planet strike it identifies as
+the Flood; that the strike broke the continent is the corpus's reading, taken
+from Marcel Terrusse's essay. On that reading the blasts sent its fragments "drifting outwards from the centre of the shock",
 swept the whole land surface, and buried the living matter — forests,
 animals, humans — "immediately and all together" in a ring around the
 impact. The corpus reads today's continental configuration and its ongoing
@@ -78,7 +79,7 @@ the corpus's reading, taken from the essay:
 
 3. **Raël's own commentary, answering readers** (*Let's Welcome the
    Extraterrestrials*, ch. 1, `LWTE-1:28–31`; commentary voice, not a
-   dictated Message — labelled as such per ADR 0013). Asked about
+   dictated Message; ADR 0018). Asked about
    radiometric dates, Raël answers that the methods err by assuming that
    « le comportement atomique actuel a toujours été le même », « car rien
    n'est constant dans l'univers ni dans l'espace ni dans le temps »
@@ -91,10 +92,8 @@ the corpus's reading, taken from the essay:
    mechanism: the record keeps the planet's deep age and offers no
    mechanism, and a stated mechanism would still be a new record.
 
-The corpus has treated the whole volume as canon. Whether a guide's essay
-printed with the message carries canonical weight is a stance question
-the record now carries as its first revision trigger, for the founder to
-rule on; the record's third alternative states the case that it does not.
+A guide's essay printed with the message carries no canonical weight
+(ADR 0018); the record's third alternative states this.
 
 ## The citation
 
@@ -147,8 +146,7 @@ in the passive margins and rifts the breakup itself produced) are the
 strong alternatives, now read against their sources by review 0001, and
 the corpus has no mechanism that reconciles radiometric ages with its
 timeline — the record says so rather than supplying one. The commentary-not-message objection is now a
-statement of fact about authorship joined to an open question about
-weight; the Flood-geology-inheritance objection completes the set.
+statement of fact about authorship and about its weight (ADR 0018); the Flood-geology-inheritance objection completes the set.
 
 ## Evidence status
 
@@ -172,8 +170,8 @@ weight; the Flood-geology-inheritance objection completes the set.
 
 ## Revision triggers
 
-As in the machine record — the founder's ruling on the canonical weight of
-signed contributions printed with the messages; collation against a 1979
+As in the machine record — a founder's revision of ADR 0018, which places signed
+contributions printed with the messages outside the canon; collation against a 1979
 printing or a reading of Dietz and Holden (1970); changes to 0010/0019/0059
 or the lattice; adoption of a dating mechanism (a new record); public prose
 drifting to a young planet, a denied breakup, or specified impact sites.

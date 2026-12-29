@@ -65,7 +65,7 @@ list of corrections on 2026-12-29.
 - Records with a changed statement or scope go up one minor version; records
   with corrected locators only, and 0003, one patch version. 0073 changes
   only its list of pages. Specifications, evidence maps and the catalog
-  follow. Ids, kinds, relations, evidence statuses and public labels are
+  follow. Claim ids, kinds, relations, evidence statuses and public labels are
   unchanged.
 - English pages bound to these records move `core_versions`. Translations keep
   the version they were made from until they are redone.

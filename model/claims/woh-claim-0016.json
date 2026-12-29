@@ -42,8 +42,14 @@
     },
     {
       "source_id": "intelligent-design-message-from-the-designers",
-      "locator": "Message of December 13, 1997, pp. 358-360 (the request opened to all nations; the terms for the site); Author's Postscript, pp. 367-369 (Raël's own account)",
+      "locator": "Message of December 13, 1997, pp. 358-361 (the request opened to all nations; the terms for the site)",
       "role": "canonical_basis",
+      "access": "excerpt"
+    },
+    {
+      "source_id": "intelligent-design-message-from-the-designers",
+      "locator": "Author's Postscript, pp. 367-369 (Raël's own account, not a dictated Message)",
+      "role": "primary_text",
       "access": "excerpt"
     },
     {
@@ -64,7 +70,7 @@
     },
     {
       "id": "alt-0016-temple-appropriation",
-      "statement": "The Third Temple identification appropriates a Jewish expectation into a frame its own tradition does not recognize; the mapping tells us about the canon, not about the expectation."
+      "statement": "The Third Temple identification appropriates a Jewish expectation into a frame its own tradition does not recognize; the mapping tells us about its makers, not about the expectation."
     },
     {
       "id": "alt-0016-diplomatic-impossibility",
