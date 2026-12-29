@@ -1,6 +1,6 @@
 ---
 title: "ADR 0027: Who speaks in the third book, and nine records that follow"
-status: proposed
+status: accepted
 date: 2026-12-29
 decision_makers:
   - project founder
